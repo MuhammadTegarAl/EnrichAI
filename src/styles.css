@@ -18,3 +18,5 @@
 .images.many{flex-wrap:wrap}.images.many>div{flex:0 0 90px}.images.many>.primary-image{flex:0 0 150px}.images.many>.add-image{flex:0 0 70px}
 
 .sidebar nav>small:first-child{margin-top:6px}.backend h2{font-size:16px;line-height:24px}
+
+.seed-picker{max-height:55vh;overflow:auto;display:grid;gap:8px}.seed-picker>button{display:flex;align-items:center;gap:14px;text-align:left;border:1px solid #e5e7eb;border-radius:8px;padding:10px}.seed-picker>button[aria-pressed="true"]{border-color:#7c3aed}.seed-picker img{width:64px;height:58px;object-fit:contain;background:#f4f3f1}.seed-picker small{display:block;color:#64748b;margin-top:5px}

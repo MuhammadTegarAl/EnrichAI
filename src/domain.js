@@ -1,5 +1,5 @@
 import rawTaxonomy from './taxonomy.json' with { type: 'json' };
-export const TYPES={Footwear:['Running Shoes','Sneakers','Training Shoes','Sandals','Boots'],Clothing:['T-Shirt','Shirt','Hoodie','Jacket','Pants','Dress'],Accessories:['Backpack','Tote Bag','Cap','Sunglasses','Belt','Watch']};
+export const TYPES=Object.fromEntries([['Footwear','footwear_type'],['Clothing','clothing_type'],['Accessories','accessory_type']].map(([category,key])=>[category,rawTaxonomy.find(f=>f.key===key).format.split(' | ')]));
 const bagTypes=['Backpack','Tote Bag','Shoulder Bag','Crossbody Bag','Handbag','Bucket Bag','Clutch','Duffel Bag','Gym Bag','Waist Bag','Wallet','Card Holder','Pouch'];
 const bagKeys=['accessory_closure','strap_type','handle_type','carry_style','structure','compartment_count','external_pockets','internal_pockets','laptop_compartment','laptop_size','bottle_pocket','capacity'];
 export const taxonomy=rawTaxonomy.map(r=>({...r,allowed:r.format.includes(' | ')?r.format.split(' | '):undefined,required:false}));
@@ -19,7 +19,7 @@ export function fieldsFor(category,productType){return taxonomy.filter(f=>{
  return true;
 });}
 export const initialDraft=()=>({sku:'NIKE-PEGASUS-41-BLK',title:"Nike Pegasus 41 Men's Road Running Shoes",brand:'Nike',category:'Footwear',productType:'Running Shoes',images:['/assets/asset-1.webp','/assets/asset-2.webp','/assets/asset-3.webp','/assets/asset-4.webp'],sourceNote:'',price:140});
-export const initialState=()=>({version:1,draft:initialDraft(),suggestions:[],approved:null,history:[]});
+export const initialState=()=>({version:1,draft:initialDraft(),suggestions:[],approved:null,history:[],records:{}});
 export function allowedValues(field,draft){
  if(field.key==='product_type') return TYPES[draft.category];
  if(field.format==='Same normalized color list')return taxonomy.find(f=>f.key==='primary_color').allowed;
@@ -64,7 +64,7 @@ export function applySuggestions(draft,suggestions,now=new Date().toISOString())
   else (field.category==='Global'?attributes:categoryAttributes)[s.key]=s.value;
   provenance[s.key]={policy:field?.policy||'SOURCE_PREFERRED',confidence:s.confidence,evidence:s.evidence||'Mock visual fixture; reviewed by catalog operator',method:s.edited?'human_edited':'human_approved',approved_at:now};
  }
- return {schema_version:'catalog-enrich-v1',sku:draft.sku,title:draft.title,brand:draft.brand,category:draft.category.toLowerCase(),product_type:draft.productType,description,images:[...draft.images],price:{amount:draft.price,currency:'USD'},attributes,[draft.category.toLowerCase()]:categoryAttributes,seo:{meta_title:draft.title,meta_description:description.slice(0,160),slug:draft.title.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')},status:'approved',enrichment:{provider:'mock',approved_at:now,provenance},pending_fields:suggestions.filter(s=>!s.selected).map(s=>s.key)};
+ return {schema_version:'catalog-enrich-v1',sku:draft.sku,title:draft.title,brand:draft.brand,category:draft.category.toLowerCase(),product_type:draft.productType,description,images:[...draft.images],price:{amount:draft.price,currency:'USD'},attributes,[draft.category.toLowerCase()]:categoryAttributes,seo:{meta_title:draft.title,meta_description:description.slice(0,160),slug:draft.title.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')},status:'approved',enrichment:{provider:suggestions.find(s=>s.provider)?.provider||'mock',approved_at:now,provenance},pending_fields:suggestions.filter(s=>!s.selected).map(s=>s.key)};
 }
 export function flatAttributes(p){return {...p.attributes,...p[p.category]};}
 const canonical=v=>String(v).toLowerCase().replace(/women['’]?s|female/g,'woman').replace(/men['’]?s|male/g,'man').replace(/\bmen\b/g,'man').replace(/\bwomen\b/g,'woman').replace(/[^a-z0-9]+/g,' ').trim();

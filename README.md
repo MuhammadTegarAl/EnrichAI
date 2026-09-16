@@ -1,109 +1,77 @@
 # Catalog Enrich AI
 
-A working executive prototype adapted from the supplied Stitch export. The four linked screens are Product Editor → Review AI Suggestions → Backend Product Data → Consumer PLP/Search.
+Stitch-based demo: Product Editor → human review → structured JSON → consumer search/filter.
 
-## Run locally
+Live demo: https://enrich-ai-gules.vercel.app/
 
-Requires Node.js 22 or later and npm. No API key is needed.
+## Run
 
-```sh
-npm ci
-npm run dev -- --host 127.0.0.1 --port 4173 --strictPort
-```
+Node 22+, `npm ci`, then `npm run dev -- --host 127.0.0.1 --port 4173 --strictPort`.
+Open http://localhost:4173. Vite serves both the UI and `/api/service` locally.
 
-Open http://localhost:4173. Use this same hostname consistently: browser storage is separate for `localhost` and `127.0.0.1`.
+- `npm test`: domain, seed coverage, server authentication, persistence contract, concurrency, AI policy and quota tests.
+- `npm run build`: static UI in `dist/client`, plus preserved Sites packaging.
+- `npm run test:sites`: inherited static Sites deployment checks.
 
-```sh
-npm test           # taxonomy, approval, evidence and search tests
-npm run build     # production output in dist/client
-npm run preview -- --host 127.0.0.1 --port 4174
-```
+Without server environment variables the demo explicitly stays in local/mock mode. Do not mistake the backend JSON screen for a database connection. Vercel runs `api/service.js`; the inherited Sites worker does not implement these APIs.
 
-The included Sites packaging helper also produces `dist/server/index.js`; it is inherited from the starter and is not a Gemini backend. Nothing has been deployed.
+## Seed data
 
-## Two-minute demo
+53 products: 8 original Stitch footwear examples plus 45 fictional Everyday Studio products covering every combination of:
 
-1. Start in Product Editor with the Nike Pegasus sample. Click **Enrich with AI**.
-2. Click **Review Suggestions**, then **Select All High Confidence**. Selection does not apply changes yet.
-3. Review **Upper Material = Mesh** and **Surface / Terrain = Road**, and check those two rows. Leave Secondary Color and the three unknown technical fields unchecked.
-4. Click **Apply 12 Suggestions**. Backend Product Data shows only the approved description and 11 attributes. Unapproved fields are listed as pending, not published as values.
-5. Open **Consumer Preview**. Search `black men's running shoes`: 8 sample products match.
-6. Select **Upper Material → Mesh**: results narrow to 6. Change sort, remove filter chips, or try an empty search.
-7. Toggle **Use enriched attributes** in the demo toolbar to show the difference when the structured attributes are unavailable.
+- Footwear, Clothing, Accessories
+- Newborn, Infant, Toddler, Kids, Adult
+- Male, Female, Unisex
 
-To start over, use the reset icon beside Sarah Jenkins in the sidebar. Drafts, suggestions and approvals persist in the current browser. Changing title, brand, category, type or images invalidates suggestions and the current approved snapshot, preventing stale data from appearing downstream.
+Use **Products** or **Choose product** to switch editor records. The new seed pictures are clearly labeled illustrative SVGs, not product photography. Gender and age are supplied catalog metadata, never inferred from colors. Search/filter includes age group and material. All product types from the master taxonomy are available in the editor; the seed collection covers demographic combinations, not every possible taxonomy value.
 
-## What works
+The initial search remains `black men's running shoes` for the original executive walkthrough. Clear it or choose Clothing/Accessories to explore the expanded catalog.
 
-- Editable product title, brand, category and type.
-- Local JPG/PNG/WebP upload, image URLs, and pasted JSON arrays of image URLs. Up to eight images, each local upload under 1 MB. URL images require network access; default Stitch assets and fonts are local.
-- Asynchronous mock enrichment with a loading state.
-- Human selection, bulk high-confidence selection, editing, evidence notes and approval.
-- Source-required fields cannot be selected through the editor without a value and evidence note; application validation also rejects them without evidence.
-- Approved JSON, copy action, download action, SEO fields derived from approved content, and a small local history.
-- Search, compound filters, counts, chips, sorting, wishlist, product details and a no-results state.
-- Global, Footwear, Clothing and Accessories taxonomies from the referenced EAA conversation. Product-type applicability excludes irrelevant bag/eyewear/headwear fields and clothing top/bottom fields.
-- Responsive layouts and keyboard-operable controls.
+## Free server setup
 
-## Deliberate demo limits
+Use **Supabase Free**, **Gemini Developer API Free**, and the existing Vercel project only if its plan permits the intended use. Vercel Hobby is restricted to personal/noncommercial use. A business demo needs an eligible hosting plan/provider; do not silently upgrade. Supabase Free currently includes 500 MB database storage and may pause after inactivity. Gemini free quotas vary by project/model and free-tier submitted content may be used to improve Google's products: use demo data only.
 
-This is a frontend prototype with one editable hero SKU and seven other pre-enriched footwear samples. Clothing and Accessories have schemas and category-aware sample suggestions, but the seeded storefront photography remains footwear. Replace images/title/brand when testing another category. Sample values and confidence scores are deterministic fixtures: uploaded images are **not analyzed** and no Gemini request is made. Values must be reviewed even when marked high confidence. Source notes are recorded, not independently fetched or verified.
+1. Create/select a Supabase **Free** project. Run `database/setup.sql`, then `database/seed.sql` in its SQL Editor. The seed is idempotent and never overwrites saved work. Regenerate with `node scripts/seed-sql.mjs` after changing fixtures.
+2. In Google AI Studio create/select a Gemini project **without billing enabled**. Create an API key. Do not enable paid billing or automatic paid fallback.
+3. Put the following **server-only** values in Vercel project Environment Variables (Production), then redeploy. For local development use ignored `.env.local` and restart Vite. Never paste keys in chat or commit them.
 
-Only a focused subset of the master taxonomy is suggested per product. Browser storage is not a production database. Local uploaded images use data URLs and share browser storage capacity. The backend view is a live structured frontend payload, not an external service. Feeds, PIM integrations, authentication, purchasing and real publishing are outside scope. Prices are demo fixtures, not current retail prices.
+| Variable | Value |
+| --- | --- |
+| `SUPABASE_URL` | Project URL |
+| `SUPABASE_SERVICE_ROLE_KEY` | Server service-role key from the project API settings |
+| `DEMO_ADMIN_PASSWORD` | A long random demo password (at least 24 characters) |
+| `GEMINI_API_KEY` | API key from an unbilled Gemini project |
+| `GEMINI_MODEL` | `gemini-2.5-flash-lite` (verify availability in your project's free tier) |
+| `GEMINI_FREE_TIER_CONFIRMED` | `true` only after verifying that project's billing is disabled |
 
-**Embedded browser export caveat:** the JSON download action runs without a console error, but this Codex in-app browser did not emit a download event or confirm a saved file during testing. Use Copy JSON, open the app in a regular browser, or use the included `qa/sample-approved-product.json`. The copy action reported success in the browser. This limitation is not presented as a verified file download.
+4. Open **Connect workspace** and enter the demo password. This loads the shared server copy, replacing the browser draft. Use the same password on another device.
+5. **Save Draft** persists the current workspace; **Apply Suggestions** also attempts a server save. The status explicitly distinguishes server success, local-only saves, and failed saves. Editing alone does not automatically publish server changes. Browser storage is a recovery cache.
+6. Test a save on device A and reload the server copy on device B. AI Configuration should show Gemini and configured database. Test one live enrichment and inspect the approved JSON provider `gemini`.
 
-## Project structure
+The app cannot inspect your Google billing account; the confirmation variable is an operator guard, not a billing API check. Free status depends on the external account settings. The database atomically caps live AI at 20 attempts/day and one per 10 seconds for the whole demo. Lower provider quotas can still return 429. Requests stop on quota exhaustion; there is no paid fallback, automatic retry, image generation, grounding, or background polling.
 
-- `src/App.jsx`: four screens and their focused UI components.
-- `src/styles.css`: responsive components using Stitch's palette, typography, density and layout.
-- `src/taxonomy.json`: complete master attribute configuration transcribed from EAA 2026.
-- `src/domain.js`: applicability, enum/type validation, approval payload and search matching.
-- `src/enrichment.js`: mock provider and prepared same-origin HTTP adapter.
-- `src/catalog.js`: seeded product records and hero-record replacement.
-- `public/assets`: 15 locally cached original Stitch image assets.
-- `reference/stitch`: unmodified export HTML, screenshots and design document.
-- `STITCH-AUDIT.md`: source audit and implementation decisions.
-- `design-qa.md`, `qa/`: visual and interaction verification.
+## Storage and safeguards
 
-## Connecting Gemini later
+One small JSONB workspace holds drafts, suggestions, selected approvals and history for up to 100 products. This deliberately avoids production PIM complexity. Read-only consumers receive seeded/approved products; private drafts and source provenance are not returned by the public catalog endpoint. Database tables have RLS enabled with no anonymous/authenticated policies. Only the server service role can access them.
 
-The UI calls `enrichmentProvider.enrich(draft, { signal })`. Keep that contract.
+Editing and AI require an eight-hour HttpOnly, SameSite cookie obtained with the demo password. Changing the password invalidates existing sessions. This shared password is appropriate for a controlled demo, not production multi-user administration. Server saves use revision checks: simultaneous stale saves fail instead of overwriting another device. Use **Reload server copy** to resolve a conflict (this discards the current local edits).
 
-1. Implement a server endpoint, for example `POST /api/enrich`. Store the Gemini API key on that server; do not add it to browser code or a `VITE_` environment variable.
-2. Receive the product draft and load the authoritative taxonomy server-side. Treat title, images and source text as product data. Resolve permitted image inputs and verified source excerpts on the server.
-3. Ask Gemini for a structured response using the schema below. Return null when source-required evidence is unavailable. Do not accept model-supplied policy declarations as authoritative.
-4. Validate category/type applicability, enum values, multi-value arrays, numeric units, confidence ranges and source evidence server-side. Also preserve the client validation and approval step for UX.
-5. Set `enrichmentProvider = createHttpProvider('/api/enrich')` in `src/enrichment.js`. The adapter handles cancellation, HTTP failures, JSON parsing and response validation. Add your backend proxy configuration or serve the API on the same origin.
-6. Update provider metadata in the approved payload and the visible mock labels, then test with representative labeled products. Confidence should not be described as measured accuracy.
+The request/workspace limit is 3 MB. Keep uploaded images small, or use hosted HTTPS image URLs. Up to four images are resized to 1024 pixels and sent as inline JPEGs for each Gemini call. Remote images need CORS permission; otherwise upload directly. The server never fetches arbitrary user-supplied image URLs.
 
-Expected response:
+Gemini receives the authoritative taxonomy and supplied source notes. Suggestions are schema-validated and always start unselected. SOURCE_REQUIRED attributes without an exact supporting excerpt in supplied title/notes are nulled server-side. This checks evidence presence, not source truth. Human review remains mandatory, especially for descriptions and technical claims. Confidence is a model estimate, not calibrated accuracy. Source notes and text in images are untrusted input.
 
-```json
-{
-  "suggestions": [
-    {
-      "key": "primary_color",
-      "value": "Black",
-      "confidence": 0.98,
-      "evidence": "Product image 1",
-      "reason": "Dominant visible upper color."
-    },
-    {
-      "key": "water_protection",
-      "value": null,
-      "confidence": 0,
-      "evidence": "",
-      "reason": "No verified supplier specification."
-    }
-  ]
-}
-```
+## Deployment
 
-`description` is a special string suggestion. Other keys come from the active taxonomy; multi-value fields must use arrays. Provider output cannot auto-approve a value: the client validator always initializes `selected: false`.
+The GitHub repository is connected to Vercel. `vercel.json` uses `npm ci`, `npm run build`, and `dist/client`. Hash routes need no rewrite. Server keys must not use the `VITE_` prefix. Changes on `main` trigger Vercel builds; configure environment values before expecting live storage/AI.
 
-## Deploy on Vercel
+## Files
 
-Import `MuhammadTegarAl/EnrichAI` and use the repository root as Root Directory. `vercel.json` sets the Vite framework, `npm ci`, `npm run build`, and output directory `dist/client`. No environment variables are required for this mock demo. Routes use URL hashes, so no server-side route rewrite is needed.
+- `src/App.jsx`, `src/styles.css`: Stitch visual language and four screens.
+- `src/catalog.js`, `public/seeds`: seed products and illustrative images.
+- `src/domain.js`, `src/taxonomy.json`: taxonomy, policies, validation and approval.
+- `src/enrichment.js`, `src/storage.js`: mock/live adapters and image normalization.
+- `server/service.js`, `api/service.js`: Gemini, database, auth, public catalog API.
+- `database/setup.sql`, `database/seed.sql`: restricted schema, quota and safe initial seed.
+- `reference/stitch`, `STITCH-AUDIT.md`: original source and design audit.
 
-All visitors get their own browser-local draft and approvals. Sharing the URL does not share a user's saved catalog state.
+No checkout, payments, product feeds or third-party PIM integrations are enabled. All prices and added product claims are demo fixtures.
