@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container": "#eaedff", "surface-container-low": "#f2f3ff", "surface-container-high": "#e2e7ff", "inverse-primary": "#b8c4ff", "primary-fixed": "#dde1ff", "on-background": "#131b2e", "outline-variant": "#c4c5d5", "on-secondary-fixed-variant": "#5a00c6", "primary": "#00288e", "surface": "#faf8ff", "surface-tint": "#3755c3", "tertiary-fixed": "#85f8c4", "inverse-on-surface": "#eef0ff", "on-primary": "#ffffff", "tertiary-fixed-dim": "#68dba9", "inverse-surface": "#283044", "on-tertiary-container": "#5bcf9e", "on-error": "#ffffff", "on-secondary-container": "#fffbff", "on-primary-fixed": "#001453", "on-tertiary-fixed-variant": "#005137", "background": "#faf8ff", "error": "#ba1a1a", "tertiary": "#003d28", "on-secondary": "#ffffff", "secondary-container": "#8a4cfc", "surface-container-highest": "#dae2fd", "secondary": "#712ae2", "error-container": "#ffdad6", "on-surface": "#131b2e", "surface-dim": "#d2d9f4", "outline": "#757684", "on-primary-container": "#a8b8ff", "surface-variant": "#dae2fd", "on-tertiary-fixed": "#002114", "on-secondary-fixed": "#25005a", "secondary-fixed-dim": "#d2bbff", "surface-bright": "#faf8ff", "secondary-fixed": "#eaddff", "surface-container-lowest": "#ffffff", "on-error-container": "#93000a", "primary-fixed-dim": "#b8c4ff", "on-tertiary": "#ffffff", "on-primary-fixed-variant": "#173bab", "tertiary-container": "#00563a", "on-surface-variant": "#444653", "primary-container": "#1e40af" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter-compact": "0.5rem", "space-md": "0.75rem", "space-sm": "0.5rem", "space-lg": "1.25rem", "gutter": "1rem", "space-xl": "2rem", "margin": "1.5rem", "margin-compact": "1rem", "space-xs": "0.25rem" }, "fontFamily": { "headline-lg": [ "Inter" ], "body-md": [ "Inter" ], "headline-xl": [ "Inter" ], "label-md": [ "Inter" ], "code-sm": [ "JetBrains Mono" ], "body-lg": [ "Inter" ], "body-sm": [ "Inter" ], "label-sm": [ "Inter" ], "headline-md": [ "Inter" ] }, "fontSize": { "headline-lg": [ "20px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "body-md": [ "13px", { "lineHeight": "18px", "fontWeight": "400" } ], "headline-xl": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-md": [ "13px", { "lineHeight": "18px", "fontWeight": "500" } ], "code-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "400" } ], "body-lg": [ "15px", { "lineHeight": "22px", "fontWeight": "400" } ], "body-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "400" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" } ], "headline-md": [ "16px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest border-r border-outline-variant/40 z-50 flex flex-col justify-between select-none"><div class="flex flex-col flex-1 min-h-0"><div class="h-14 px-margin-compact flex items-center justify-between border-b border-outline-variant/30"><div class="flex items-center gap-space-sm"><img alt="Catalog Enrich AI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1VbECd1r6GfpGUQxCFZKkVXH04I0R6Dgc6d9SPnIkS5Szd-0U60XwI2fVlsiy58YfeEMuoGZlzfWplqVvFHc6y0g8zTJcsqBk2i3Q47hObtPLYTezXFRxZ7cnf2vA13R1BRWxIwVBoGNr8M1xzEYl9RfHrebJXhgmE2ZyWh7d9UPelDSgLU3tKtHtZDNa83-LpqF5M435CM6eJ4rB29-ScAJF48uc-JwMkghBL2pexc0etUSHhsPbdOXQ"/><div class="flex flex-col leading-none"><span class="font-headline-md text-headline-md text-primary font-bold tracking-tight">Catalog Enrich</span><span class="font-label-sm text-label-sm text-outline mt-0.5">v2.4 Enterprise</span></div></div></div><div class="flex-1 overflow-y-auto py-space-sm px-space-sm space-y-space-md"><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-outline uppercase tracking-wider">Catalog</div><nav class="space-y-0.5" data-active-classes="bg-primary text-on-primary font-medium shadow-sm"><a class="flex items-center justify-between px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="products" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">inventory_2</span><span>Products</span></div><span class="font-code-sm text-code-sm px-1.5 py-0.5 rounded-full bg-surface-container-high text-on-surface font-medium">1,420</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-1.5 rounded transition-colors bg-primary text-on-primary font-medium shadow-sm" data-path="add-product" href="#"><span class="material-symbols-outlined text-[18px]">add_box</span><span>Add Product</span></a></nav></div><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-secondary uppercase tracking-wider flex items-center justify-between"><span>AI Enrichment</span><span class="material-symbols-outlined text-[14px] text-secondary">auto_awesome</span></div><nav class="space-y-0.5" data-active-classes="bg-secondary-container text-on-secondary-container font-medium"><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="enrichment-workspace" href="#"><span class="material-symbols-outlined text-[18px]">temp_preferences_custom</span><span>Enrichment Workspace</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="enrichment-history" href="#"><span class="material-symbols-outlined text-[18px]">history_toggle_off</span><span>Enrichment History</span></a></nav></div><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-outline uppercase tracking-wider">Data</div><nav class="space-y-0.5" data-active-classes="bg-primary text-on-primary font-medium"><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="backend-overview" href="#"><span class="material-symbols-outlined text-[18px]">data_object</span><span>Backend Overview</span></a></nav></div><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-outline uppercase tracking-wider">Customer Experience</div><nav class="space-y-0.5" data-active-classes="bg-primary text-on-primary font-medium"><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="product-listing-preview" href="#"><span class="material-symbols-outlined text-[18px]">view_kanban</span><span>Product Listing Preview</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="search-preview" href="#"><span class="material-symbols-outlined text-[18px]">manage_search</span><span>Search Preview</span></a></nav></div><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-outline uppercase tracking-wider">Settings</div><nav class="space-y-0.5" data-active-classes="bg-primary text-on-primary font-medium"><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="attribute-taxonomy" href="#"><span class="material-symbols-outlined text-[18px]">account_tree</span><span>Attribute Taxonomy</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="ai-configuration" href="#"><span class="material-symbols-outlined text-[18px]">tune</span><span>AI Configuration</span></a></nav></div></div></div><div class="p-space-sm border-t border-outline-variant/40 bg-surface-container-low/40"><div class="flex items-center justify-between p-space-sm rounded bg-surface-container-lowest border border-outline-variant/30"><div class="flex items-center gap-space-sm min-w-0"><div class="relative flex-shrink-0"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-tertiary-fixed border-2 border-surface-container-lowest"></span></div><div class="min-w-0 flex-1"><div class="font-label-md text-label-md text-on-surface font-semibold truncate leading-tight">Sarah Jenkins</div><div class="font-body-sm text-body-sm text-outline truncate leading-tight">Catalog Lead</div></div></div><div class="flex items-center gap-1"><button class="p-1 text-outline hover:text-on-surface rounded transition-colors" title="Switch Tenant" type="button"><span class="material-symbols-outlined text-[18px]">swap_horiz</span></button><button class="p-1 text-outline hover:text-on-surface rounded transition-colors" title="Settings" type="button"><span class="material-symbols-outlined text-[18px]">settings</span></button></div></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-14 bg-surface-container-lowest border-b border-outline-variant/40 z-40 px-margin-compact flex items-center justify-between"><div class="flex items-center gap-space-md"><nav class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#">Catalog</a><span class="text-outline-variant">/</span><a class="hover:text-primary transition-colors" href="#">Products</a><span class="text-outline-variant">/</span><span class="text-on-surface font-semibold truncate max-w-[200px]">Nike Pegasus 41</span></nav><span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm font-semibold bg-surface-container-high text-primary tracking-wide uppercase border border-outline-variant/30">Prototype</span></div><div class="w-1/3 max-w-md relative"><div class="absolute inset-y-0 left-0 pl-2.5 flex items-center pointer-events-none text-outline"><span class="material-symbols-outlined text-[18px]">search</span></div><input class="w-full h-8 pl-8 pr-14 bg-surface-container-low border border-outline-variant/50 rounded font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary" placeholder="Search products, attributes, SKUs..." type="text"/><div class="absolute inset-y-0 right-0 pr-2 flex items-center pointer-events-none"><kbd class="font-code-sm text-code-sm bg-surface-container-highest px-1.5 py-0.5 rounded text-on-surface-variant border border-outline-variant/40">Cmd+K</kbd></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-sm border-r border-outline-variant/40 pr-space-md"><span class="font-label-sm text-label-sm text-outline uppercase">Enrichment Pipeline:</span><span class="inline-flex items-center gap-1 font-label-md text-label-md text-tertiary font-medium"><span class="w-2 h-2 rounded-full bg-tertiary-fixed"></span> 99.4% Valid</span></div><div class="relative"><button class="p-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low rounded transition-colors relative" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-lowest"></span></button></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden lg:flex flex-col text-right leading-none"><span class="font-label-md text-label-md text-on-surface font-semibold">Catalog Operator</span><span class="font-label-sm text-label-sm text-outline mt-0.5">Senior Specialist</span></div></div></div></header><main class="w-full pt-14 px-margin bg-background min-h-screen"><div class="flex flex-col w-full pb-24">
+<!-- Top Context Header Section -->
+<div class="flex flex-col gap-space-md mb-space-lg">
+<!-- Breadcrumb & Status Meta -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant">
+<span>Catalog</span>
+<span class="text-outline-variant font-body-sm">/</span>
+<span class="text-on-surface-variant">Nike Pegasus 41</span>
+<span class="text-outline-variant font-body-sm">/</span>
+<span class="text-primary font-semibold">Review Suggestions</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-primary font-code-sm text-code-sm font-medium">
+          BATCH_ID: #ENR-8841-A2
+        </span>
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-tertiary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed"></span>
+          AI Model v4.2 Ready
+        </span>
+</div>
+</div>
+<!-- Title & Compact Product Identity Banner -->
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-space-md p-space-md bg-surface-container-lowest rounded-xl shadow-sm">
+<div class="flex items-center gap-space-md">
+<!-- Shoe Thumbnail Placeholder -->
+<div class="relative w-14 h-14 rounded-lg bg-surface-container overflow-hidden flex-shrink-0 flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Studio side-profile product photography of a sleek Nike Pegasus 41 road running shoe in stealth triple black colorway, soft dramatic studio rim lighting, matte technical mesh upper on clean neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7w6PwSWXe6vMMqpJPgH8wBvFEPH5p7PdGxmIUaE9XGI0dO0r1doS2lwIuBsUTJM_udW_rx5Pl5_5WcVx1gs4e62o86MH0R8ZMff8ZDoaHH9h9TMoH37aw1_9HaPw2knryhuy_4I1oTztCbfGoYmwUDOR7CeLdARvyCjWl1UcNxkUqXNB4XYuqiSNz--PAO5iaZ-uaa7sLbXjtFNYdXa5F6TuN5Ecb3DEvJogbe0hisx80G0mWuyfa"/>
+<span class="absolute bottom-1 right-1 w-2.5 h-2.5 rounded-full bg-tertiary-fixed"></span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-sm flex-wrap">
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight">
+              Review AI Suggestions
+            </h1>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-label-sm font-label-sm bg-secondary-fixed text-on-secondary-fixed font-semibold">
+              Needs Approval
+            </span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+<span class="font-semibold text-on-surface">Nike Pegasus 41 Men's Road Running Shoes</span>
+<span class="text-outline-variant">•</span>
+<span>Nike · Footwear · Road Running</span>
+<span class="text-outline-variant">•</span>
+<span class="font-code-sm text-code-sm text-outline">SKU: NIKE-PEGASUS-41-BLK</span>
+</div>
+</div>
+</div>
+<!-- Quick Metrics Pill Group -->
+<div class="flex items-center gap-space-xs self-start lg:self-center">
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-surface-container-low text-on-surface font-label-md text-label-md">
+<span class="font-code-sm font-semibold">12</span>
+<span class="text-on-surface-variant font-body-sm">Total</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-tertiary/10 text-tertiary font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span class="font-code-sm font-semibold">9</span>
+<span class="font-label-sm uppercase tracking-wide">High Confidence</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-secondary-fixed/40 text-secondary font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-code-sm font-semibold">3</span>
+<span class="font-label-sm uppercase tracking-wide">Need Review</span>
+</div>
+<button class="ml-2 inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-secondary-fixed text-secondary hover:bg-secondary hover:text-on-secondary font-label-md text-label-md transition-colors" id="btn-accept-all-high" type="button">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+<span>Accept All High Confidence</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Review Center Container -->
+<div class="max-w-5xl w-full mx-auto flex flex-col gap-space-lg">
+<!-- 1. Description Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px]">auto_awesome</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Product Description</h2>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+            96% Confidence
+          </span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-2.5 py-1 rounded hover:bg-surface-container-low text-on-surface-variant text-label-md font-label-md transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Refine Prompt</span>
+</button>
+<button class="px-2.5 py-1 rounded hover:bg-surface-container-low text-secondary text-label-md font-label-md transition-colors flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+<span>Regenerate</span>
+</button>
+</div>
+</div>
+<!-- Narrative Text Block with Left Accent Bar -->
+<div class="relative bg-surface-container-low/70 rounded-lg p-space-md pl-space-lg">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary rounded-l-lg"></div>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+          The Nike Pegasus 41 Men's Road Running Shoes combine responsive cushioning with a lightweight, breathable upper designed for everyday road running. The streamlined low-top silhouette features a secure lace-up closure, supportive heel architecture, and an adaptable all-black aesthetic engineered for daily endurance training and lifestyle miles.
+        </p>
+</div>
+<!-- Footer Actions & Expandable Explanation -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pt-space-xs">
+<label class="inline-flex items-center gap-space-sm cursor-pointer select-none">
+<input checked="" class="suggestion-checkbox w-4 h-4 rounded text-primary focus:ring-0 accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Accept Description into Catalog</span>
+</label>
+<details class="group">
+<summary class="inline-flex items-center gap-1 font-body-sm text-body-sm text-outline hover:text-secondary cursor-pointer list-none transition-colors">
+<span class="material-symbols-outlined text-[16px] group-open:rotate-180 transition-transform">info</span>
+<span>Why this suggestion?</span>
+</summary>
+<div class="mt-2 p-space-sm bg-surface-container rounded text-body-sm font-body-sm text-on-surface-variant">
+            Synthesized from Product Title + 3 high-res visual assets confirming low-top profile, technical engineered mesh, and dual ReactX sole construction.
+          </div>
+</details>
+</div>
+</div>
+<!-- 2. Structured Attributes Review Section -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-lg">
+<!-- Section Header -->
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Structured Attributes</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Taxonomy-aligned attributes extracted directly from image telemetry and SKU metadata.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-code-sm text-code-sm text-outline">Grouped by Confidence</span>
+</div>
+</div>
+<!-- GROUP A: HIGH CONFIDENCE -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between px-space-xs py-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-tertiary font-bold">Group A: High Confidence Suggestions</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-code-sm text-code-sm font-semibold">6 Approved Pre-check</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Ready for 1-click ingest</span>
+</div>
+<!-- Attribute Rows -->
+<div class="flex flex-col gap-1">
+<!-- Row 1: Gender -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors gap-2 bg-surface-container-low/40">
+<div class="flex items-center gap-space-md min-w-[220px]">
+<input checked="" class="suggestion-checkbox high-conf-cb w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface-variant min-w-[110px]">Gender</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold px-2.5 py-1 bg-surface-container-lowest rounded shadow-sm">Male</span>
+</div>
+<div class="flex items-center gap-space-md flex-1 justify-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-code-sm text-code-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> 98%
+              </span>
+<details class="group hidden md:block">
+<summary class="text-outline hover:text-secondary text-body-sm font-body-sm list-none cursor-pointer flex items-center gap-1">
+<span>Explanation</span>
+<span class="material-symbols-outlined text-[14px]">help_outline</span>
+</summary>
+<div class="absolute right-12 z-20 mt-1 max-w-xs p-2 rounded bg-inverse-surface text-inverse-on-surface font-body-sm text-body-sm shadow-md">
+                  Detected directly from source title string: "Men's Road Running Shoes"
+                </div>
+</details>
+<button class="p-1 text-outline hover:text-on-surface rounded hover:bg-surface-container transition-colors" title="Edit attribute value" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Row 2: Age Group -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors gap-2 bg-surface-container-low/40">
+<div class="flex items-center gap-space-md min-w-[220px]">
+<input checked="" class="suggestion-checkbox high-conf-cb w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface-variant min-w-[110px]">Age Group</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold px-2.5 py-1 bg-surface-container-lowest rounded shadow-sm">Adult</span>
+</div>
+<div class="flex items-center gap-space-md flex-1 justify-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-code-sm text-code-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> 95%
+              </span>
+<span class="text-outline text-body-sm font-body-sm hidden md:inline">Inferred from size chart &amp; adult taxonomy tree</span>
+<button class="p-1 text-outline hover:text-on-surface rounded hover:bg-surface-container transition-colors" title="Edit attribute value" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Row 3: Primary Color -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors gap-2 bg-surface-container-low/40">
+<div class="flex items-center gap-space-md min-w-[220px]">
+<input checked="" class="suggestion-checkbox high-conf-cb w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface-variant min-w-[110px]">Primary Color</span>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-surface-container-lowest rounded shadow-sm">
+<span class="w-3 h-3 rounded-full bg-neutral-900 shadow-inner"></span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Black</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md flex-1 justify-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-code-sm text-code-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> 99%
+              </span>
+<span class="text-outline text-body-sm font-body-sm hidden md:inline">Consistent dominance across 3 high-res views</span>
+<button class="p-1 text-outline hover:text-on-surface rounded hover:bg-surface-container transition-colors" title="Edit attribute value" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Row 4: Product Type -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors gap-2 bg-surface-container-low/40">
+<div class="flex items-center gap-space-md min-w-[220px]">
+<input checked="" class="suggestion-checkbox high-conf-cb w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface-variant min-w-[110px]">Product Type</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold px-2.5 py-1 bg-surface-container-lowest rounded shadow-sm">Running Shoes</span>
+</div>
+<div class="flex items-center gap-space-md flex-1 justify-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-code-sm text-code-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> 99%
+              </span>
+<span class="text-outline text-body-sm font-body-sm hidden md:inline">Matches canonical Google Merchant Center category</span>
+<button class="p-1 text-outline hover:text-on-surface rounded hover:bg-surface-container transition-colors" title="Edit attribute value" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Row 5: Shoe Height -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors gap-2 bg-surface-container-low/40">
+<div class="flex items-center gap-space-md min-w-[220px]">
+<input checked="" class="suggestion-checkbox high-conf-cb w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface-variant min-w-[110px]">Shoe Height</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold px-2.5 py-1 bg-surface-container-lowest rounded shadow-sm">Low Top</span>
+</div>
+<div class="flex items-center gap-space-md flex-1 justify-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-code-sm text-code-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> 95%
+              </span>
+<span class="text-outline text-body-sm font-body-sm hidden md:inline">Ankle collar profile detected under lateral silhouette</span>
+<button class="p-1 text-outline hover:text-on-surface rounded hover:bg-surface-container transition-colors" title="Edit attribute value" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Row 6: Closure Type -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors gap-2 bg-surface-container-low/40">
+<div class="flex items-center gap-space-md min-w-[220px]">
+<input checked="" class="suggestion-checkbox high-conf-cb w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface-variant min-w-[110px]">Closure Type</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold px-2.5 py-1 bg-surface-container-lowest rounded shadow-sm">Lace-up</span>
+</div>
+<div class="flex items-center gap-space-md flex-1 justify-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-code-sm text-code-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> 97%
+              </span>
+<span class="text-outline text-body-sm font-body-sm hidden md:inline">Traditional eyelet lace structure confirmed</span>
+<button class="p-1 text-outline hover:text-on-surface rounded hover:bg-surface-container transition-colors" title="Edit attribute value" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- GROUP B: REQUIRES HUMAN REVIEW -->
+<div class="flex flex-col gap-space-xs pt-space-sm">
+<div class="flex items-center justify-between px-space-xs py-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Group B: Requires Human Review</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-code-sm text-code-sm font-semibold">3 Unverified</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline">Examine visual telemetry before toggling</span>
+</div>
+<div class="flex flex-col gap-1">
+<!-- Row 7: Secondary Color -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors gap-2 bg-secondary-fixed/10">
+<div class="flex items-center gap-space-md min-w-[220px]">
+<input class="suggestion-checkbox w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface-variant min-w-[110px]">Secondary Color</span>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-surface-container-lowest rounded shadow-sm">
+<span class="w-3 h-3 rounded-full bg-slate-100 shadow-sm"></span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">White</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md flex-1 justify-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-secondary font-code-sm text-code-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 78%
+              </span>
+<span class="text-on-surface-variant text-body-sm font-body-sm hidden md:inline">Midsole &amp; Swoosh pixel contrast detected</span>
+<button class="p-1 text-outline hover:text-on-surface rounded hover:bg-surface-container transition-colors" title="Edit attribute value" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Row 8: Upper Material -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors gap-2 bg-secondary-fixed/10">
+<div class="flex items-center gap-space-md min-w-[220px]">
+<input class="suggestion-checkbox w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface-variant min-w-[110px]">Upper Material</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold px-2.5 py-1 bg-surface-container-lowest rounded shadow-sm">Engineered Mesh</span>
+</div>
+<div class="flex items-center gap-space-md flex-1 justify-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-secondary font-code-sm text-code-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 84%
+              </span>
+<span class="text-on-surface-variant text-body-sm font-body-sm hidden md:inline">Porous breathable weave pattern in forefoot imagery</span>
+<button class="p-1 text-outline hover:text-on-surface rounded hover:bg-surface-container transition-colors" title="Edit attribute value" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</div>
+<!-- Row 9: Surface / Terrain -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between p-space-sm rounded-lg hover:bg-surface-container-low transition-colors gap-2 bg-secondary-fixed/10">
+<div class="flex items-center gap-space-md min-w-[220px]">
+<input class="suggestion-checkbox w-4 h-4 rounded accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-label-md text-label-md text-on-surface-variant min-w-[110px]">Surface / Terrain</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold px-2.5 py-1 bg-surface-container-lowest rounded shadow-sm">Road</span>
+</div>
+<div class="flex items-center gap-space-md flex-1 justify-end">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-secondary font-code-sm text-code-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 86%
+              </span>
+<span class="text-on-surface-variant text-body-sm font-body-sm hidden md:inline">Flat waffle outsole lug pattern matches road spec</span>
+<button class="p-1 text-outline hover:text-on-surface rounded hover:bg-surface-container transition-colors" title="Edit attribute value" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 3. Trust & Safeguards: Needs Additional Information Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[18px]">shield</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Needs Additional Information</h2>
+<p class="font-body-sm text-body-sm text-outline">
+              AI deliberately halts generation when source evidence is insufficient, preventing catalog hallucinations.
+            </p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded bg-surface-container text-outline font-label-sm text-label-sm uppercase font-semibold">
+          3 Pending Fields
+        </span>
+</div>
+<!-- List of missing fields requiring manual override -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<!-- Field 1: Water Protection -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-space-md bg-surface-container-low/60 rounded-lg gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Water Protection</span>
+<span class="font-body-sm text-body-sm text-outline">No GORE-TEX, Shield, or waterproof label badge identified in telemetry.</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<select class="h-9 px-3 rounded bg-surface-container-lowest font-body-sm text-body-sm text-on-surface focus:outline-none focus:bg-surface-container-high transition-colors">
+<option value="">Select manually ▾</option>
+<option value="none">None (Standard Mesh)</option>
+<option value="water-repellent">Water-Repellent (DWR)</option>
+<option value="waterproof">Waterproof (GORE-TEX)</option>
+</select>
+</div>
+</div>
+<!-- Field 2: Cushioning Level -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-space-md bg-surface-container-low/60 rounded-lg gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Cushioning Level</span>
+<span class="font-body-sm text-body-sm text-outline">Physical durometer / lab shock-absorption spec required for official classification.</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<select class="h-9 px-3 rounded bg-surface-container-lowest font-body-sm text-body-sm text-on-surface focus:outline-none focus:bg-surface-container-high transition-colors">
+<option value="">Select manually ▾</option>
+<option value="barefoot">Barefoot / Minimal</option>
+<option value="moderate">Moderate / Standard</option>
+<option value="maximum">Maximum Plush</option>
+</select>
+</div>
+</div>
+<!-- Field 3: Heel-to-Toe Drop -->
+<div class="flex flex-col md:flex-row md:items-center justify-between p-space-md bg-surface-container-low/60 rounded-lg gap-space-sm">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Heel-to-Toe Drop (Offset)</span>
+<span class="font-body-sm text-body-sm text-outline">Millimeter elevation differential cannot be reliably measured via 2D perspective.</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="relative flex items-center">
+<input class="h-9 w-32 px-3 pr-8 rounded bg-surface-container-lowest font-body-sm text-body-sm text-on-surface focus:outline-none" placeholder="e.g. 10" type="number"/>
+<span class="absolute right-3 font-code-sm text-code-sm text-outline">mm</span>
+</div>
+<button class="px-3 h-9 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" type="button">
+              Save
+            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Bottom Action Floating Bar -->
+<div class="fixed bottom-4 left-64 right-0 px-margin flex justify-center pointer-events-none z-30">
+<div class="pointer-events-auto max-w-4xl w-full bg-inverse-surface/95 backdrop-blur text-inverse-on-surface px-space-lg py-space-md rounded-xl shadow-xl flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[18px]">checklist</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md font-semibold text-inverse-on-surface" id="selected-count">7</span>
+<span class="font-body-md text-body-md text-outline-variant">of 10 suggestions checked</span>
+</div>
+<span class="font-body-sm text-body-sm text-outline-variant">Will push directly into live master catalog</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-4 py-2 rounded text-inverse-on-surface hover:bg-white/10 font-label-md text-label-md transition-colors" type="button">
+          Discard Changes
+        </button>
+<button class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold shadow-md transition-all active:scale-[0.98]" id="btn-apply-main" type="button">
+<span class="material-symbols-outlined text-[18px]">done_all</span>
+<span id="btn-apply-text">Apply Suggestions</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Interactive Confirmation Success Toast / Modal (Ready for Executive Demo) -->
+<div class="fixed inset-0 bg-on-surface/40 backdrop-blur-sm z-50 flex items-center justify-center p-4 transition-opacity duration-200 opacity-0 pointer-events-none" id="success-modal">
+<div class="bg-surface-container-lowest rounded-xl max-w-md w-full p-space-lg shadow-2xl flex flex-col gap-space-md transform scale-95 transition-transform duration-200" id="success-modal-card">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<button class="p-1 rounded text-outline hover:text-on-surface transition-colors" id="btn-close-modal" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-lg text-headline-lg text-on-surface font-semibold">
+          Suggestions Applied Successfully
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Enriched attributes and product narrative were merged into <strong class="text-on-surface">Nike Pegasus 41</strong>.
+        </p>
+</div>
+<!-- Quick Summary List -->
+<div class="p-space-md bg-surface-container-low rounded-lg flex flex-col gap-1.5 font-body-sm text-body-sm">
+<div class="flex items-center justify-between text-on-surface">
+<span>Attributes updated:</span>
+<span class="font-code-sm font-semibold text-tertiary">7 Fields</span>
+</div>
+<div class="flex items-center justify-between text-on-surface">
+<span>Narrative description:</span>
+<span class="font-semibold text-tertiary">Replaced &amp; Published</span>
+</div>
+<div class="flex items-center justify-between text-outline">
+<span>Manual fields pending:</span>
+<span class="font-code-sm">3 Attributes</span>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center justify-end gap-space-sm pt-space-xs">
+<button class="px-4 py-2 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" id="btn-modal-dismiss" type="button">
+          Continue Editing
+        </button>
+<button class="px-4 py-2 rounded bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md font-semibold transition-colors" type="button">
+          Back to Product Overview
+        </button>
+</div>
+</div>
+</div>
+<script>
+    (function() {
+      const checkboxes = document.querySelectorAll('.suggestion-checkbox');
+      const countEl = document.getElementById('selected-count');
+      const applyBtnText = document.getElementById('btn-apply-text');
+      const acceptHighBtn = document.getElementById('btn-accept-all-high');
+      const highCheckboxes = document.querySelectorAll('.high-conf-cb');
+      const applyBtn = document.getElementById('btn-apply-main');
+      const modal = document.getElementById('success-modal');
+      const modalCard = document.getElementById('success-modal-card');
+      const closeModal = document.getElementById('btn-close-modal');
+      const modalDismiss = document.getElementById('btn-modal-dismiss');
+
+      function updateCounter() {
+        let checkedCount = 0;
+        checkboxes.forEach(cb => {
+          if (cb.checked) checkedCount++;
+        });
+        if (countEl) countEl.textContent = checkedCount;
+        if (applyBtnText) applyBtnText.textContent = `Apply ${checkedCount} Suggestions`;
+      }
+
+      checkboxes.forEach(cb => {
+        cb.addEventListener('change', updateCounter);
+      });
+
+      if (acceptHighBtn) {
+        acceptHighBtn.addEventListener('click', () => {
+          highCheckboxes.forEach(cb => cb.checked = true);
+          // Also make sure description checkbox is checked
+          checkboxes[0].checked = true;
+          updateCounter();
+          acceptHighBtn.classList.add('bg-tertiary-fixed', 'text-on-tertiary-fixed');
+          setTimeout(() => {
+            acceptHighBtn.classList.remove('bg-tertiary-fixed', 'text-on-tertiary-fixed');
+          }, 600);
+        });
+      }
+
+      function showModal() {
+        if (!modal) return;
+        modal.classList.remove('opacity-0', 'pointer-events-none');
+        modalCard.classList.remove('scale-95');
+        modalCard.classList.add('scale-100');
+      }
+
+      function hideModal() {
+        if (!modal) return;
+        modal.classList.add('opacity-0', 'pointer-events-none');
+        modalCard.classList.add('scale-95');
+        modalCard.classList.remove('scale-100');
+      }
+
+      if (applyBtn) applyBtn.addEventListener('click', showModal);
+      if (closeModal) closeModal.addEventListener('click', hideModal);
+      if (modalDismiss) modalDismiss.addEventListener('click', hideModal);
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) hideModal();
+        });
+      }
+
+      updateCounter();
+    })();
+  </script>
+</div></main></div></body></html>

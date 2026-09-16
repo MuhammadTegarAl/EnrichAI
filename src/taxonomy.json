@@ -1,0 +1,821 @@
+[
+  {
+    "key": "product_type",
+    "label": "Product Type",
+    "type": "Enum",
+    "format": "Category-specific product type",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Global"
+  },
+  {
+    "key": "target_gender",
+    "label": "Gender",
+    "type": "Enum",
+    "format": "Male | Female | Unisex",
+    "multi": false,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Global"
+  },
+  {
+    "key": "age_group",
+    "label": "Age Group",
+    "type": "Enum",
+    "format": "Newborn | Infant | Toddler | Kids | Adult",
+    "multi": false,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Global"
+  },
+  {
+    "key": "primary_color",
+    "label": "Primary Color",
+    "type": "Enum",
+    "format": "Black | White | Grey | Red | Orange | Yellow | Green | Blue | Purple | Pink | Brown | Beige | Cream | Gold | Silver | Multicolor",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Global"
+  },
+  {
+    "key": "secondary_color",
+    "label": "Secondary Color",
+    "type": "Enum",
+    "format": "Black | White | Grey | Red | Orange | Yellow | Green | Blue | Purple | Pink | Brown | Beige | Cream | Gold | Silver | Multicolor | None",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Global"
+  },
+  {
+    "key": "accent_colors",
+    "label": "Accent Colors",
+    "type": "Enum[]",
+    "format": "Same normalized color list",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Global"
+  },
+  {
+    "key": "brand_color_name",
+    "label": "Brand Color Name",
+    "type": "Text",
+    "format": "Free text e.g. Sail / University Red / Core Black",
+    "multi": false,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Global"
+  },
+  {
+    "key": "pattern",
+    "label": "Pattern",
+    "type": "Enum",
+    "format": "Solid | Striped | Checked | Plaid | Floral | Geometric | Camouflage | Animal Print | Graphic | Logo Print | Color Block | Gradient | Abstract | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Global"
+  },
+  {
+    "key": "primary_material",
+    "label": "Primary Material",
+    "type": "Enum",
+    "format": "Cotton | Polyester | Nylon | Polyamide | Elastane | Viscose | Modal | Linen | Wool | Leather | Suede | Synthetic Leather | Synthetic | Mesh | Canvas | Denim | Fleece | Neoprene | Rubber | EVA | TPU | Metal | Plastic | Other",
+    "multi": false,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Global"
+  },
+  {
+    "key": "secondary_material",
+    "label": "Secondary Material",
+    "type": "Enum[]",
+    "format": "Same material list",
+    "multi": true,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Global"
+  },
+  {
+    "key": "material_composition",
+    "label": "Material Composition",
+    "type": "Text",
+    "format": "Free text e.g. 80% Cotton / 20% Polyester",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Global"
+  },
+  {
+    "key": "style_aesthetic",
+    "label": "Style / Aesthetic",
+    "type": "Enum",
+    "format": "Casual | Sporty | Streetwear | Athleisure | Minimalist | Classic | Preppy | Outdoor | Formal | Performance | Fashion | Vintage | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Global"
+  },
+  {
+    "key": "occasion",
+    "label": "Occasion",
+    "type": "Enum[]",
+    "format": "Casual | Work | Formal | Party | Travel | Sport | Outdoor | Lounge | Everyday | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Global"
+  },
+  {
+    "key": "activity",
+    "label": "Activity",
+    "type": "Enum[]",
+    "format": "Lifestyle | Running | Training | Basketball | Football | Tennis | Golf | Yoga | Hiking | Outdoor | Swimming | Cycling | Other",
+    "multi": true,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Global"
+  },
+  {
+    "key": "season",
+    "label": "Season",
+    "type": "Enum[]",
+    "format": "All Season | Spring | Summer | Autumn | Winter | Rainy Season | Cold Weather",
+    "multi": true,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Global"
+  },
+  {
+    "key": "functional_features",
+    "label": "Functional Features",
+    "type": "Enum[]",
+    "format": "Breathable | Quick Dry | Moisture Wicking | Stretch | Water Resistant | Waterproof | Wind Resistant | UV Protection | Thermal | Insulated | Reflective | Lightweight | Packable | Reversible | Anti-Odor | Compression | Cushioned | Shock Absorbing | Other",
+    "multi": true,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Global"
+  },
+  {
+    "key": "collection",
+    "label": "Collection / Range",
+    "type": "Text",
+    "format": "Free text",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Global"
+  },
+  {
+    "key": "collaboration",
+    "label": "Collaboration",
+    "type": "Text",
+    "format": "Free text e.g. Adidas x Wales Bonner",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Global"
+  },
+  {
+    "key": "country_of_origin",
+    "label": "Country of Origin",
+    "type": "Text",
+    "format": "Country",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Global"
+  },
+  {
+    "key": "care_instructions",
+    "label": "Care Instructions",
+    "type": "Text",
+    "format": "Free text",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Global"
+  },
+  {
+    "key": "footwear_type",
+    "label": "Footwear Type",
+    "type": "Enum",
+    "format": "Sneakers | Running Shoes | Training Shoes | Basketball Shoes | Football Shoes | Tennis Shoes | Golf Shoes | Hiking Shoes | Sandals | Slides | Slip-ons | Loafers | Oxfords | Boots | Flats | Heels | Pumps | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Footwear"
+  },
+  {
+    "key": "shoe_height",
+    "label": "Shoe Height",
+    "type": "Enum",
+    "format": "Low Top | Mid Top | High Top | Ankle | Mid Calf | Knee High | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Footwear"
+  },
+  {
+    "key": "closure_type",
+    "label": "Closure Type",
+    "type": "Enum",
+    "format": "Lace-up | Slip-on | Velcro | Buckle | Zipper | Drawstring | BOA | Combination | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Footwear"
+  },
+  {
+    "key": "toe_shape",
+    "label": "Toe Shape",
+    "type": "Enum",
+    "format": "Round | Almond | Square | Pointed | Open Toe | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Footwear"
+  },
+  {
+    "key": "upper_material",
+    "label": "Upper Material",
+    "type": "Enum",
+    "format": "Mesh | Textile | Knit | Canvas | Leather | Suede | Synthetic Leather | Synthetic | Rubber | Other",
+    "multi": true,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "lining_material",
+    "label": "Lining Material",
+    "type": "Enum",
+    "format": "Textile | Mesh | Leather | Synthetic | Fleece | Other",
+    "multi": true,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "midsole_material",
+    "label": "Midsole Material",
+    "type": "Enum",
+    "format": "EVA | Foam | PU | TPU | Rubber | Other",
+    "multi": true,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "outsole_material",
+    "label": "Outsole Material",
+    "type": "Enum",
+    "format": "Rubber | EVA | TPU | Leather | Synthetic | Other",
+    "multi": true,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "sole_type",
+    "label": "Sole Type",
+    "type": "Enum",
+    "format": "Flat | Platform | Cleated | Lugged | Studded | Cupsole | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Footwear"
+  },
+  {
+    "key": "heel_type",
+    "label": "Heel Type",
+    "type": "Enum",
+    "format": "Flat | Block | Stiletto | Kitten | Wedge | Platform | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Footwear"
+  },
+  {
+    "key": "heel_height",
+    "label": "Heel Height",
+    "type": "Enum",
+    "format": "Flat | Low | Medium | High | Very High",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Footwear"
+  },
+  {
+    "key": "shoe_width",
+    "label": "Shoe Width",
+    "type": "Enum",
+    "format": "Narrow | Standard | Wide | Extra Wide",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "cushioning_level",
+    "label": "Cushioning Level",
+    "type": "Enum",
+    "format": "Minimal | Low | Medium | High | Maximum",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "support_type",
+    "label": "Support Type",
+    "type": "Enum",
+    "format": "Neutral | Stability | Motion Control | Arch Support | Other",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "surface_terrain",
+    "label": "Surface / Terrain",
+    "type": "Enum",
+    "format": "Road | Trail | Track | Court | Indoor | Outdoor | Turf | Grass | Artificial Grass | Mixed Surface | Lifestyle",
+    "multi": true,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "footwear_activity",
+    "label": "Primary Footwear Activity",
+    "type": "Enum",
+    "format": "Lifestyle | Running | Training | Basketball | Football | Tennis | Golf | Hiking | Skateboarding | Other",
+    "multi": true,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "traction_type",
+    "label": "Traction Type",
+    "type": "Enum",
+    "format": "Standard | High Grip | Trail Grip | Court Grip | Cleated | Studded | Other",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "ankle_support",
+    "label": "Ankle Support",
+    "type": "Enum",
+    "format": "Low | Medium | High",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Footwear"
+  },
+  {
+    "key": "water_protection",
+    "label": "Water Protection",
+    "type": "Enum",
+    "format": "None | Water Resistant | Waterproof",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "breathability",
+    "label": "Breathability",
+    "type": "Enum",
+    "format": "Low | Medium | High",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "shoe_weight",
+    "label": "Shoe Weight",
+    "type": "Number + Unit",
+    "format": "g / oz",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "drop_height",
+    "label": "Heel-to-Toe Drop",
+    "type": "Number + Unit",
+    "format": "mm",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Footwear"
+  },
+  {
+    "key": "clothing_type",
+    "label": "Clothing Type",
+    "type": "Enum",
+    "format": "T-Shirt | Shirt | Polo Shirt | Blouse | Tank Top | Camisole | Hoodie | Sweatshirt | Sweater | Cardigan | Jacket | Coat | Vest | Pants | Jeans | Joggers | Shorts | Leggings | Skirt | Dress | Jumpsuit | Bodysuit | Sports Bra | Bra | Underwear | Pajamas | Swimwear | Socks | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "fit",
+    "label": "Fit",
+    "type": "Enum",
+    "format": "Skinny | Slim | Regular | Relaxed | Loose | Oversized | Compression | Tailored | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "silhouette",
+    "label": "Silhouette",
+    "type": "Enum",
+    "format": "Straight | A-Line | Bodycon | Boxy | Flared | Tapered | Wide | Fitted | Oversized | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "neckline",
+    "label": "Neckline",
+    "type": "Enum",
+    "format": "Crew Neck | V-Neck | Scoop Neck | Square Neck | Boat Neck | Sweetheart | Halter | Off Shoulder | Mock Neck | Turtleneck | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "collar_type",
+    "label": "Collar Type",
+    "type": "Enum",
+    "format": "No Collar | Point Collar | Spread Collar | Button Down Collar | Polo Collar | Mandarin Collar | Shawl Collar | Notched Collar | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "sleeve_length",
+    "label": "Sleeve Length",
+    "type": "Enum",
+    "format": "Sleeveless | Cap Sleeve | Short Sleeve | Elbow Length | 3/4 Sleeve | Long Sleeve | Extra Long",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "sleeve_style",
+    "label": "Sleeve Style",
+    "type": "Enum",
+    "format": "Regular | Raglan | Dolman | Puff | Bell | Bishop | Cap | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "garment_length",
+    "label": "Garment Length",
+    "type": "Enum",
+    "format": "Cropped | Waist Length | Regular | Longline | Mini | Knee Length | Midi | Maxi | Full Length",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "bottom_length",
+    "label": "Bottom Length",
+    "type": "Enum",
+    "format": "Micro | Short | Above Knee | Knee Length | Midi | Ankle Length | Full Length",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "rise",
+    "label": "Rise",
+    "type": "Enum",
+    "format": "Low Rise | Mid Rise | High Rise",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "leg_fit",
+    "label": "Leg Fit",
+    "type": "Enum",
+    "format": "Skinny | Slim | Straight | Tapered | Relaxed | Wide | Flared | Bootcut | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "waist_type",
+    "label": "Waist Type",
+    "type": "Enum",
+    "format": "Fixed Waist | Elastic Waist | Drawstring Waist | Adjustable Waist | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "clothing_closure",
+    "label": "Closure Type",
+    "type": "Enum",
+    "format": "Pullover | Button | Zipper | Snap | Hook and Eye | Drawstring | Wrap | Elastic | Open Front | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "hood",
+    "label": "Hood",
+    "type": "Enum",
+    "format": "No Hood | Fixed Hood | Detachable Hood",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "pocket_type",
+    "label": "Pocket Type",
+    "type": "Enum[]",
+    "format": "No Pocket | Side Pocket | Patch Pocket | Chest Pocket | Cargo Pocket | Welt Pocket | Zipper Pocket | Kangaroo Pocket | Hidden Pocket | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "hem_style",
+    "label": "Hem Style",
+    "type": "Enum",
+    "format": "Straight | Curved | Ribbed | Raw | Elastic | Cuffed | Asymmetric | Split | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "fabric_type",
+    "label": "Fabric Type",
+    "type": "Enum",
+    "format": "Jersey | Fleece | Terry | Denim | Twill | Canvas | Rib Knit | Mesh | Satin | Chiffon | Knit | Woven | Corduroy | Other",
+    "multi": false,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Clothing"
+  },
+  {
+    "key": "fabric_texture",
+    "label": "Fabric Texture",
+    "type": "Enum",
+    "format": "Smooth | Ribbed | Waffle | Brushed | Fleece | Mesh | Quilted | Crinkled | Textured | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "stretch_level",
+    "label": "Stretch Level",
+    "type": "Enum",
+    "format": "No Stretch | Low Stretch | Medium Stretch | High Stretch",
+    "multi": false,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Clothing"
+  },
+  {
+    "key": "opacity",
+    "label": "Opacity",
+    "type": "Enum",
+    "format": "Sheer | Semi-Sheer | Opaque",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "lining",
+    "label": "Lining",
+    "type": "Enum",
+    "format": "Unlined | Partially Lined | Fully Lined",
+    "multi": false,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Clothing"
+  },
+  {
+    "key": "embellishment",
+    "label": "Embellishment",
+    "type": "Enum[]",
+    "format": "None | Embroidery | Sequins | Rhinestones | Beads | Studs | Applique | Lace | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "design_details",
+    "label": "Design Details",
+    "type": "Enum[]",
+    "format": "Pleated | Ruched | Distressed | Washed | Raw Edge | Cut-out | Ripped | Frayed | Ruffled | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "branding_level",
+    "label": "Branding Visibility",
+    "type": "Enum",
+    "format": "No Visible Branding | Subtle | Moderate | Prominent",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "logo_placement",
+    "label": "Logo Placement",
+    "type": "Enum[]",
+    "format": "Chest | Center Chest | Back | Sleeve | Waist | Leg | Side | All-over | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Clothing"
+  },
+  {
+    "key": "accessory_type",
+    "label": "Accessory Type",
+    "type": "Enum",
+    "format": "Backpack | Tote Bag | Shoulder Bag | Crossbody Bag | Handbag | Bucket Bag | Clutch | Duffel Bag | Gym Bag | Waist Bag | Wallet | Card Holder | Pouch | Cap | Bucket Hat | Beanie | Visor | Belt | Scarf | Gloves | Sunglasses | Watch | Necklace | Bracelet | Ring | Earrings | Hair Accessory | Keychain | Lanyard | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "accessory_shape",
+    "label": "Shape",
+    "type": "Enum",
+    "format": "Rectangular | Square | Round | Oval | Bucket | Half Moon | Trapezoid | Structured | Irregular | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "accessory_closure",
+    "label": "Closure Type",
+    "type": "Enum",
+    "format": "Zipper | Magnetic | Snap | Buckle | Drawstring | Velcro | Flap | Twist Lock | Open | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "strap_type",
+    "label": "Strap Type",
+    "type": "Enum",
+    "format": "No Strap | Fixed | Adjustable | Detachable | Chain | Shoulder | Crossbody | Backpack Strap | Wrist Strap | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "handle_type",
+    "label": "Handle Type",
+    "type": "Enum",
+    "format": "No Handle | Top Handle | Double Handle | Side Handle | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "carry_style",
+    "label": "Carry Style",
+    "type": "Enum",
+    "format": "Hand Carry | Shoulder | Crossbody | Backpack | Waist | Wrist | Other",
+    "multi": true,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "structure",
+    "label": "Structure",
+    "type": "Enum",
+    "format": "Structured | Semi-Structured | Soft / Slouchy",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "compartment_count",
+    "label": "Number of Compartments",
+    "type": "Integer",
+    "format": "0+",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "external_pockets",
+    "label": "External Pockets",
+    "type": "Integer",
+    "format": "0+",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "internal_pockets",
+    "label": "Internal Pockets",
+    "type": "Integer",
+    "format": "0+",
+    "multi": false,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Accessories"
+  },
+  {
+    "key": "laptop_compartment",
+    "label": "Laptop Compartment",
+    "type": "Boolean",
+    "format": "Yes | No",
+    "multi": false,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Accessories"
+  },
+  {
+    "key": "laptop_size",
+    "label": "Laptop Size Compatibility",
+    "type": "Enum",
+    "format": "11 inch | 13 inch | 14 inch | 15 inch | 16 inch | 17 inch | Other",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Accessories"
+  },
+  {
+    "key": "bottle_pocket",
+    "label": "Bottle Pocket",
+    "type": "Boolean",
+    "format": "Yes | No",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "adjustable",
+    "label": "Adjustable",
+    "type": "Boolean",
+    "format": "Yes | No",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "reversible",
+    "label": "Reversible",
+    "type": "Boolean",
+    "format": "Yes | No",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Accessories"
+  },
+  {
+    "key": "accessory_dimensions",
+    "label": "Product Dimensions",
+    "type": "Text",
+    "format": "L × W × H + Unit",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Accessories"
+  },
+  {
+    "key": "capacity",
+    "label": "Capacity",
+    "type": "Number + Unit",
+    "format": "Litre / ml",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Accessories"
+  },
+  {
+    "key": "weight",
+    "label": "Weight",
+    "type": "Number + Unit",
+    "format": "g / kg",
+    "multi": false,
+    "policy": "SOURCE_REQUIRED",
+    "category": "Accessories"
+  },
+  {
+    "key": "frame_shape",
+    "label": "Eyewear Frame Shape",
+    "type": "Enum",
+    "format": "Aviator | Round | Square | Rectangle | Cat Eye | Wayfarer | Oval | Geometric | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "lens_type",
+    "label": "Lens Type",
+    "type": "Enum",
+    "format": "Clear | Tinted | Gradient | Mirrored | Polarized | Photochromic | Other",
+    "multi": false,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Accessories"
+  },
+  {
+    "key": "hat_style",
+    "label": "Headwear Style",
+    "type": "Enum",
+    "format": "Baseball Cap | Trucker Cap | Snapback | Dad Cap | Bucket Hat | Beanie | Visor | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "brim_type",
+    "label": "Brim Type",
+    "type": "Enum",
+    "format": "Flat | Curved | Wide | Short | No Brim",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "belt_buckle_type",
+    "label": "Belt Buckle Type",
+    "type": "Enum",
+    "format": "Pin Buckle | Auto Lock | Slide | Snap | D-Ring | Other",
+    "multi": false,
+    "policy": "VISUAL_INFERENCE_ALLOWED",
+    "category": "Accessories"
+  },
+  {
+    "key": "jewelry_material",
+    "label": "Jewelry Material",
+    "type": "Enum",
+    "format": "Gold | Silver | Stainless Steel | Brass | Leather | Fabric | Plastic | Other",
+    "multi": true,
+    "policy": "SOURCE_PREFERRED",
+    "category": "Accessories"
+  }
+]

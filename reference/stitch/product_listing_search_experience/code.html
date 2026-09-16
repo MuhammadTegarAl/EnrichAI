@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-tint":"#3755c3","inverse-surface":"#283044","on-secondary-fixed-variant":"#5a00c6","error":"#ba1a1a","tertiary-fixed":"#85f8c4","secondary-fixed-dim":"#d2bbff","secondary-container":"#8a4cfc","surface-bright":"#faf8ff","on-tertiary-fixed":"#002114","on-tertiary":"#ffffff","primary-fixed-dim":"#b8c4ff","surface-container-lowest":"#ffffff","on-surface-variant":"#444653","inverse-on-surface":"#eef0ff","surface-container-high":"#e2e7ff","on-tertiary-fixed-variant":"#005137","on-secondary":"#ffffff","background":"#faf8ff","primary":"#00288e","on-secondary-container":"#fffbff","on-primary-fixed-variant":"#173bab","on-tertiary-container":"#5bcf9e","tertiary":"#003d28","on-primary-fixed":"#001453","on-surface":"#131b2e","tertiary-container":"#00563a","on-secondary-fixed":"#25005a","surface-container":"#eaedff","error-container":"#ffdad6","on-primary":"#ffffff","outline-variant":"#c4c5d5","on-error":"#ffffff","tertiary-fixed-dim":"#68dba9","surface-variant":"#dae2fd","surface-container-highest":"#dae2fd","secondary-fixed":"#eaddff","on-primary-container":"#a8b8ff","primary-fixed":"#dde1ff","primary-container":"#1e40af","surface-dim":"#d2d9f4","secondary":"#712ae2","on-background":"#131b2e","inverse-primary":"#b8c4ff","outline":"#757684","surface-container-low":"#f2f3ff","on-error-container":"#93000a","surface":"#faf8ff"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-sm":"0.5rem","space-lg":"1.25rem","space-xs":"0.25rem","space-xl":"2rem","margin-compact":"1rem","gutter-compact":"0.5rem","gutter":"1rem","margin":"1.5rem","space-md":"0.75rem"},"fontFamily":{"label-md":["Inter"],"label-sm":["Inter"],"body-sm":["Inter"],"code-sm":["JetBrains Mono"],"headline-xl":["Inter"],"headline-md":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"headline-lg":["Inter"]},"fontSize":{"label-md":["13px",{"lineHeight":"18px","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"code-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"headline-xl":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["16px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["15px",{"lineHeight":"22px","fontWeight":"400"}],"body-md":["13px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg":["20px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full bg-surface-container-low px-gutter py-space-xs text-center border-b border-outline-variant/30"><p class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">Free express shipping on orders over $100 · 30-day effortless returns</p></div><div class="h-20 max-w-7xl mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-xl"><a class="font-headline-xl text-headline-xl font-bold tracking-widest text-on-surface uppercase" data-path="home" href="#">LIFESTYLE</a></div><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold border-b-2 border-primary pb-1"><a class="font-label-md text-label-md tracking-wide uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="new-arrivals" href="#">New</a><a class="font-label-md text-label-md tracking-wide uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="men-collection" href="#">Men</a><a class="font-label-md text-label-md tracking-wide uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="women-collection" href="#">Women</a><a class="font-label-md text-label-md tracking-wide uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="kids-collection" href="#">Kids</a><a aria-current="page" class="tracking-wide uppercase transition-colors text-primary font-semibold border-b-2 border-primary pb-1" data-path="footwear" href="#">Footwear</a><a class="font-label-md text-label-md tracking-wide uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="clothing" href="#">Clothing</a><a class="font-label-md text-label-md tracking-wide uppercase text-on-surface-variant hover:text-on-surface transition-colors" data-path="accessories" href="#">Accessories</a><a class="font-label-md text-label-md tracking-wide uppercase text-error hover:text-error transition-colors font-semibold" data-path="sale" href="#">Sale</a></nav><div class="flex items-center gap-space-md"><button aria-label="Search" class="p-space-xs text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">search</span></button><a aria-label="Wishlist" class="p-space-xs text-on-surface-variant hover:text-on-surface transition-colors relative" data-path="wishlist" href="#"><span class="material-symbols-outlined text-[22px]">favorite</span><span class="absolute top-0 right-0 w-4 h-4 rounded-full bg-primary text-on-primary font-label-sm text-[10px] leading-4 flex items-center justify-center font-bold">2</span></a><a aria-label="Cart" class="p-space-xs text-on-surface-variant hover:text-on-surface transition-colors relative" data-path="shopping-cart" href="#"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-0 right-0 w-4 h-4 rounded-full bg-primary text-on-primary font-label-sm text-[10px] leading-4 flex items-center justify-center font-bold">1</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-space-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface-container-lowest min-h-screen"><div class="flex flex-col w-full">
+<!-- Discovery & Context Canvas -->
+<section class="w-full bg-surface-container-low/40 border-b border-outline-variant/30">
+<div class="max-w-7xl mx-auto px-margin pt-space-lg pb-space-xl">
+<!-- Micro Breadcrumbs -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant mb-space-md">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Footwear</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="text-on-surface font-semibold">Men's Running Shoes</span>
+</nav>
+<!-- Search Formulation Bar -->
+<div class="relative w-full max-w-3xl mb-space-lg">
+<div class="relative flex items-center bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm focus-within:border-primary focus-within:shadow-md transition-all">
+<span class="material-symbols-outlined text-outline ml-space-md text-[22px]">search</span>
+<input aria-label="Search catalog" class="w-full bg-transparent px-space-sm py-3 font-body-lg text-body-lg text-on-surface focus:outline-none placeholder:text-outline" placeholder="Search performance footwear, apparel, accessories..." type="text" value="black men's running shoes"/>
+<button class="p-space-xs mr-space-xs text-outline hover:text-on-surface transition-colors" title="Clear query" type="button">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+</button>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-lg py-2.5 rounded-lg mr-1.5 transition-colors uppercase tracking-wider" type="button">
+            Search
+          </button>
+</div>
+</div>
+<!-- Result Summary & Sort Engine -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-md">
+<div>
+<div class="flex items-baseline gap-space-xs">
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">
+              Search results for <span class="italic font-normal">“black men's running shoes”</span>
+</h1>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">(24 products found)</span>
+</div>
+</div>
+<!-- Sort Control -->
+<div class="flex items-center gap-space-xs self-start md:self-auto">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Sort by:</span>
+<div class="relative inline-block">
+<select class="appearance-none bg-surface-container-lowest border border-outline-variant hover:border-outline font-label-md text-label-md text-on-surface py-1.5 pl-3 pr-8 rounded-lg cursor-pointer focus:outline-none focus:border-primary transition-colors">
+<option selected="">Relevance</option>
+<option>Newest Arrivals</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+<option>Customer Rating</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-[18px] text-outline">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Enriched Catalog Data Signal Banner -->
+<div class="w-full bg-secondary-fixed/30 border border-secondary-fixed-dim/40 rounded-xl p-space-md flex items-start sm:items-center gap-space-sm mb-space-md">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0">auto_awesome</span>
+<div class="flex-1">
+<p class="font-body-sm text-body-sm text-on-surface leading-snug">
+<strong class="font-semibold text-secondary">Better product discovery with enriched catalog data</strong> — Products are accurately matched using structured attributes such as color, gender, activity, material, and product type.
+          </p>
+</div>
+</div>
+<!-- Active Filter Strip -->
+<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant mr-1 uppercase tracking-wider">Applied Filters:</span>
+<span class="inline-flex items-center gap-1 bg-surface-container-lowest border border-outline-variant text-on-surface font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-xs">
+          Gender: Men
+          <button class="hover:text-error transition-colors flex items-center" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1 bg-surface-container-lowest border border-outline-variant text-on-surface font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-xs">
+<span class="w-2 h-2 rounded-full bg-black inline-block"></span>
+          Color: Black
+          <button class="hover:text-error transition-colors flex items-center" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1 bg-surface-container-lowest border border-outline-variant text-on-surface font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-xs">
+          Type: Running Shoes
+          <button class="hover:text-error transition-colors flex items-center" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1 bg-surface-container-lowest border border-outline-variant text-on-surface font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-xs">
+          Material: Mesh (16)
+          <button class="hover:text-error transition-colors flex items-center" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<button class="font-label-sm text-label-sm text-primary hover:underline ml-space-xs uppercase tracking-wider font-semibold" type="button">
+          Clear All
+        </button>
+</div>
+</div>
+</section>
+<!-- Main Catalog Space -->
+<section class="w-full max-w-7xl mx-auto px-margin py-space-xl">
+<div class="flex flex-col lg:flex-row gap-space-xl items-start">
+<!-- Faceted Attribute Filter Sidebar (280px desktop) -->
+<aside class="w-full lg:w-[280px] shrink-0 space-y-space-lg">
+<div class="flex items-center justify-between pb-space-sm border-b border-outline-variant/40">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">Filters</h2>
+<button class="font-label-sm text-label-sm text-primary hover:underline uppercase tracking-wider" type="button">
+            Clear Filters
+          </button>
+</div>
+<!-- Facet: Category -->
+<div class="space-y-space-sm pb-space-md border-b border-outline-variant/30">
+<button class="w-full flex items-center justify-between font-label-md text-label-md font-semibold text-on-surface text-left" type="button">
+<span>Category</span>
+<span class="material-symbols-outlined text-[18px] text-outline">expand_less</span>
+</button>
+<div class="space-y-2 pt-1 font-body-sm text-body-sm text-on-surface">
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors">Footwear</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">24</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group pl-3">
+<span class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors font-medium text-primary">Running Shoes</span>
+</span>
+<span class="text-primary font-label-sm text-label-sm">24</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group pl-3">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Sneakers</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">48</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group pl-3">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Training Shoes</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">18</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group pl-3">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Basketball Shoes</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">12</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group pl-3">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Slides</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">6</span>
+</label>
+</div>
+</div>
+<!-- Facet: Gender -->
+<div class="space-y-space-sm pb-space-md border-b border-outline-variant/30">
+<button class="w-full flex items-center justify-between font-label-md text-label-md font-semibold text-on-surface text-left" type="button">
+<span>Gender</span>
+<span class="material-symbols-outlined text-[18px] text-outline">expand_less</span>
+</button>
+<div class="space-y-2 pt-1 font-body-sm text-body-sm text-on-surface">
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors font-medium">Men</span>
+</span>
+<span class="text-primary font-label-sm text-label-sm">24</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Women</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">31</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Unisex</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">9</span>
+</label>
+</div>
+</div>
+<!-- Facet: Color Swatches -->
+<div class="space-y-space-sm pb-space-md border-b border-outline-variant/30">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Color</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Black Selected</span>
+</div>
+<div class="grid grid-cols-6 gap-2 pt-1">
+<!-- Black (Active) -->
+<button class="group flex flex-col items-center gap-1 focus:outline-none" title="Black" type="button">
+<div class="w-7 h-7 rounded-full bg-black border-2 border-surface-container-lowest ring-2 ring-primary flex items-center justify-center transition-all">
+<span class="material-symbols-outlined text-white text-[14px]">check</span>
+</div>
+<span class="font-label-sm text-[10px] text-on-surface font-semibold">Black</span>
+</button>
+<!-- White -->
+<button class="group flex flex-col items-center gap-1 focus:outline-none opacity-60 hover:opacity-100" title="White" type="button">
+<div class="w-7 h-7 rounded-full bg-white border border-outline-variant flex items-center justify-center transition-all group-hover:scale-105"></div>
+<span class="font-label-sm text-[10px] text-on-surface-variant">White</span>
+</button>
+<!-- Grey -->
+<button class="group flex flex-col items-center gap-1 focus:outline-none opacity-60 hover:opacity-100" title="Grey" type="button">
+<div class="w-7 h-7 rounded-full bg-gray-500 border border-transparent flex items-center justify-center transition-all group-hover:scale-105"></div>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Grey</span>
+</button>
+<!-- Blue -->
+<button class="group flex flex-col items-center gap-1 focus:outline-none opacity-60 hover:opacity-100" title="Blue" type="button">
+<div class="w-7 h-7 rounded-full bg-blue-700 border border-transparent flex items-center justify-center transition-all group-hover:scale-105"></div>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Blue</span>
+</button>
+<!-- Red -->
+<button class="group flex flex-col items-center gap-1 focus:outline-none opacity-60 hover:opacity-100" title="Red" type="button">
+<div class="w-7 h-7 rounded-full bg-red-600 border border-transparent flex items-center justify-center transition-all group-hover:scale-105"></div>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Red</span>
+</button>
+<!-- Green -->
+<button class="group flex flex-col items-center gap-1 focus:outline-none opacity-60 hover:opacity-100" title="Green" type="button">
+<div class="w-7 h-7 rounded-full bg-emerald-700 border border-transparent flex items-center justify-center transition-all group-hover:scale-105"></div>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Green</span>
+</button>
+</div>
+</div>
+<!-- Facet: Activity -->
+<div class="space-y-space-sm pb-space-md border-b border-outline-variant/30">
+<button class="w-full flex items-center justify-between font-label-md text-label-md font-semibold text-on-surface text-left" type="button">
+<span>Activity</span>
+<span class="material-symbols-outlined text-[18px] text-outline">expand_less</span>
+</button>
+<div class="space-y-2 pt-1 font-body-sm text-body-sm text-on-surface">
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors font-medium">Running</span>
+</span>
+<span class="text-primary font-label-sm text-label-sm">24</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Training</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">14</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Lifestyle</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">37</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Basketball</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">8</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Outdoor</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">11</span>
+</label>
+</div>
+</div>
+<!-- Facet: Style -->
+<div class="space-y-space-sm pb-space-md border-b border-outline-variant/30">
+<button class="w-full flex items-center justify-between font-label-md text-label-md font-semibold text-on-surface text-left" type="button">
+<span>Style Aesthetic</span>
+<span class="material-symbols-outlined text-[18px] text-outline">expand_less</span>
+</button>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<button class="px-2.5 py-1 bg-surface-container border border-outline-variant/50 rounded text-on-surface font-label-sm text-label-sm hover:border-primary transition-colors" type="button">Sporty</button>
+<button class="px-2.5 py-1 bg-primary text-on-primary rounded font-label-sm text-label-sm" type="button">Performance</button>
+<button class="px-2.5 py-1 bg-surface-container border border-outline-variant/50 rounded text-on-surface font-label-sm text-label-sm hover:border-primary transition-colors" type="button">Streetwear</button>
+<button class="px-2.5 py-1 bg-surface-container border border-outline-variant/50 rounded text-on-surface font-label-sm text-label-sm hover:border-primary transition-colors" type="button">Casual</button>
+<button class="px-2.5 py-1 bg-surface-container border border-outline-variant/50 rounded text-on-surface font-label-sm text-label-sm hover:border-primary transition-colors" type="button">Minimalist</button>
+</div>
+</div>
+<!-- Facet: Material (Mesh Checked) -->
+<div class="space-y-space-sm pb-space-md border-b border-outline-variant/30">
+<button class="w-full flex items-center justify-between font-label-md text-label-md font-semibold text-on-surface text-left" type="button">
+<span>Upper Material</span>
+<span class="material-symbols-outlined text-[18px] text-outline">expand_less</span>
+</button>
+<div class="space-y-2 pt-1 font-body-sm text-body-sm text-on-surface">
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors font-medium">Engineered Mesh</span>
+</span>
+<span class="text-primary font-label-sm text-label-sm font-semibold">16</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Textile / Knit</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">6</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Leather Accents</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">2</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Synthetic Overlay</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">5</span>
+</label>
+</div>
+</div>
+<!-- Facet: Shoe Height -->
+<div class="space-y-space-sm pb-space-md border-b border-outline-variant/30">
+<button class="w-full flex items-center justify-between font-label-md text-label-md font-semibold text-on-surface text-left" type="button">
+<span>Shoe Height</span>
+<span class="material-symbols-outlined text-[18px] text-outline">expand_less</span>
+</button>
+<div class="space-y-2 pt-1 font-body-sm text-body-sm text-on-surface">
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors font-medium">Low Top</span>
+</span>
+<span class="text-primary font-label-sm text-label-sm">22</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Mid Top</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">2</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">High Top</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">0</span>
+</label>
+</div>
+</div>
+<!-- Facet: Surface / Terrain -->
+<div class="space-y-space-sm">
+<button class="w-full flex items-center justify-between font-label-md text-label-md font-semibold text-on-surface text-left" type="button">
+<span>Surface / Terrain</span>
+<span class="material-symbols-outlined text-[18px] text-outline">expand_less</span>
+</button>
+<div class="space-y-2 pt-1 font-body-sm text-body-sm text-on-surface">
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors font-medium">Road / Pavement</span>
+</span>
+<span class="text-primary font-label-sm text-label-sm">20</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Trail Running</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">4</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Track &amp; Court</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">3</span>
+</label>
+<label class="flex items-center justify-between cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="group-hover:text-primary transition-colors text-on-surface-variant">Everyday Commute</span>
+</span>
+<span class="text-outline font-label-sm text-label-sm">15</span>
+</label>
+</div>
+</div>
+</aside>
+<!-- Main Product Grid Matrix (8 Realistic Running Shoes) -->
+<main class="flex-1 w-full">
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-space-lg">
+<!-- PRODUCT 1: Nike Pegasus 41 (Enriched Attribute Demonstration Highlight) -->
+<article class="group relative flex flex-col bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200">
+<!-- Badges & Actions Overlay -->
+<div class="absolute top-3 left-3 z-10 flex flex-col gap-1.5">
+<span class="bg-primary text-on-primary font-label-sm text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded">
+                New Arrival
+              </span>
+</div>
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-xs border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-error hover:scale-105 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<!-- Product Visual Container -->
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden flex items-center justify-center p-4">
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="Editorial studio photograph of Nike Pegasus 41 black men's road running shoes on a clean light architectural pedestal. Sleek breathable engineered mesh upper in deep pitch black with subtle reflective swoosh accent, sculptured aerodynamic foam midsole, crisp precision studio lighting, commercial athletic footwear aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtB83PRoaX1YdFg45LlpgOA4eqoSTi3N85Lp-ZulQOgoOKpQSo5xezgNsBcZ1NxCGnePkMJyyzMLHiUz0V8MV-L3WdzKZOJyI0aBJpSfLxv_WPLNONhuaP5D6XBx9XFT61WWPmTvTO-a-lNdm2O9kqB5SW6cgpxq-Y6fA9NjLnaIc5Lrsm4cuHgv3TH6JZ9ofmCOmUnXtt1j7DyiiN29a8tUuQaylqSX1OgRy44S6l5Decf8u_neOy"/>
+</div>
+<!-- Demo Note: Structured Matching Tag -->
+<div class="bg-secondary-fixed/40 px-3 py-1.5 border-b border-secondary-fixed-dim/30">
+<p class="font-code-sm text-[10px] text-secondary font-medium tracking-tight truncate flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">verified</span>
+                Matched: Black · Men · Running · Mesh · Road
+              </p>
+</div>
+<!-- Details -->
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold tracking-wider uppercase">Nike</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                  Pegasus 41
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Men's Road Running Shoes</p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/20">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$140</span>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-[11px] text-on-surface-variant">3 Colors</span>
+<div class="flex -space-x-1 ml-1">
+<span class="w-2.5 h-2.5 rounded-full bg-black ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-slate-400 ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-blue-900 ring-1 ring-white"></span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 2: Adidas Supernova Rise 2 -->
+<article class="group relative flex flex-col bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200">
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-xs border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-error hover:scale-105 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden flex items-center justify-center p-4">
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="Adidas Supernova Rise 2 men's running shoes in triple black with charcoal grey Dreamstrike midsole details. Side profile studio shot on minimalist neutral grey surface, premium technical sports footwear photography, sharp contrast and balanced soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6-wn0bBmKifo26ervQxIDFN33I5cgJTozfingZSt91FTJ2wzy1AvO7vdNtZ0O-ir-bY3-0mfqdakUcoZZjMBs-4n2fATU_Yj56ru7B4t7d6-qmsSdh07bVRvGMh0pjp_zK3hvudcod7XS1f0q8Lax6N98hlKLj8hv_guFw9yKpizC1kucG-GCWvFyT0NAWF5PagWotaDUmuxAs9PmwlXNTCUr8k6Iib6f0ZQOE0t2dh7dKe7Y1WUD"/>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold tracking-wider uppercase">Adidas</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                  Supernova Rise 2
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Men's Daily Daily Trainer</p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/20">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$130</span>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-[11px] text-on-surface-variant">2 Colors</span>
+<div class="flex -space-x-1 ml-1">
+<span class="w-2.5 h-2.5 rounded-full bg-black ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-zinc-600 ring-1 ring-white"></span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 3: New Balance Fresh Foam X 1080 -->
+<article class="group relative flex flex-col bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200">
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-xs border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-error hover:scale-105 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden flex items-center justify-center p-4">
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="New Balance Fresh Foam X 1080 men's road running shoe in phantom black with metallic silver N logo and textured honeycomb maximalist midsole. Clean studio catalog photography against off-white background with subtle reflective shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIDiYudyNQdZpj1ZL3vdIXpFK-45CagMMjPQTi6NBqRBjUBUgY5qi8RiNNy-KWXuKU5tJj288EfJLoba23AXpQyrj11V6KySvBgz4LgQHtfkGVIGbgLjWENz_Z8NQXAv3MU6QyKKw63JJPl8B6WdKCCYq2hJ56CWh4bGoK8uuUJhxeOLGjUSalwTInB_OO22-WD7FsE3Rt7csW6oO3hug5wNiqIYlm0KCJSPO5ju6CrNNydaOQU8vO"/>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold tracking-wider uppercase">New Balance</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                  Fresh Foam X 1080v13
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Men's Max Cushion Running</p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/20">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$165</span>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-[11px] text-on-surface-variant">4 Colors</span>
+<div class="flex -space-x-1 ml-1">
+<span class="w-2.5 h-2.5 rounded-full bg-black ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-gray-200 ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-blue-800 ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-slate-700 ring-1 ring-white"></span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 4: Under Armour Infinite Elite 2 -->
+<article class="group relative flex flex-col bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200">
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-xs border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-error hover:scale-105 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden flex items-center justify-center p-4">
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="Under Armour Infinite Elite 2 high-performance men's road running shoe in matte black with stealth graphite accents and durable responsive outsole. High resolution commercial product shot on warm light grey platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHJtSWm3oli01nxuy1Xo8N8m9H8J6el2ZILXyoABJ1Cobpb50zszqnoDIUq3puAxZ1sg6grRbxkCVkAsNdLmWqy8OQ9c26yn9CQth0lHpiZUPnwA0YmOIDEsLcKmDtBOKD7G7R_JzakVaqNlW_JWSLptNCxyfS3sbHIh40aSSv5xt7vcq8R7mf-cuoxdwhtfVfH2-hxwc0buGxpnRgY8BNm74ALBCzUlEiFX9z3CwPJV1jj2-1GMNy"/>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold tracking-wider uppercase">Under Armour</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                  Infinite Elite 2
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Men's Endurance Road Shoe</p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/20">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$160</span>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-[11px] text-on-surface-variant">2 Colors</span>
+<div class="flex -space-x-1 ml-1">
+<span class="w-2.5 h-2.5 rounded-full bg-black ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-zinc-800 ring-1 ring-white"></span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 5: Nike Vomero 18 -->
+<article class="group relative flex flex-col bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200">
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-xs border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-error hover:scale-105 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden flex items-center justify-center p-4">
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="Nike Vomero 18 premium road running shoes for men in black and dark smoke grey. Dynamic studio 45 degree profile showcasing plush dual-density ZoomX and ReactX foam sole, breathable micro-engineered mesh upper, clean e-commerce studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpHk6jIrb7e6I4vcOZ0vWjdFjdTtDzh9QNxpTQi9EYU-XnRgmMYXDvfnTleroPLNBwQzzOfq7vFWdSqLDkO-hc3V7R4Bu-_yD8rTi2biZJVCKHst-M89Uk8g-0-kidDu9lAIGj3Qpqi-urRtpRQAt_NKlsrZUi0wWYnpQVaEo4g5eq32qJY0ASxECCrdeo3XYJhgACiw2m4pE0a63MGM9bWDevKwwQ4Al0cfyL1lEYaY0ARAdgYAfr"/>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold tracking-wider uppercase">Nike</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                  Vomero 18
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Men's Road Running Shoes</p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/20">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$155</span>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-[11px] text-on-surface-variant">3 Colors</span>
+<div class="flex -space-x-1 ml-1">
+<span class="w-2.5 h-2.5 rounded-full bg-black ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-slate-500 ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-neutral-100 ring-1 ring-white"></span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 6: ASICS Novablast 5 -->
+<article class="group relative flex flex-col bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200">
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-xs border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-error hover:scale-105 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden flex items-center justify-center p-4">
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="ASICS Novablast 5 men's running shoe in sleek midnight black with geometric sculpted FF BLAST PLUS ECO midsole and tonal black tiger stripes. Studio e-commerce photography with sharp focus and clean neutral background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxMbfA5Vb6YyZ_SImLOKObROUBWEdH-y2XJsCkm8W13dKhkzh-1mzom2ZL6AC6XqwrI_pdcy9KrSCF3VNo10Ic_7jh1Y5ZJazQ0sWP1qD_hdgVwxc-56OPhy8AX0CC2QoS7uvtwKiIfjq6weEP-rnSuXCCVTWZ3zvqFEEnxS9qDtptg3_1ZvlaInlV-umonf9zG7T-boydyS9bPv2Ki-x09upnTZsh5IBJPb55muE11OwXK2WcjD86"/>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold tracking-wider uppercase">ASICS</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                  Novablast 5
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Men's Energy Return Trainer</p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/20">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$150</span>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-[11px] text-on-surface-variant">2 Colors</span>
+<div class="flex -space-x-1 ml-1">
+<span class="w-2.5 h-2.5 rounded-full bg-black ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-stone-700 ring-1 ring-white"></span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 7: New Balance FuelCell Rebel v4 -->
+<article class="group relative flex flex-col bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200">
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-xs border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-error hover:scale-105 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden flex items-center justify-center p-4">
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="New Balance FuelCell Rebel v4 lightweight racing flat and fast tempo running shoe in black and phantom grey. Angular aerodynamic geometric sole, ultralight mesh upper, premium footwear editorial catalog rendering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALcr_zDpRBJ5X9vod_rf3iWl9U50f5VKLHEjX06d-7sg5pP8SCCReTMUTyZvJRcK17rCFdVewFy1Y3PiXWNKABcAWCMKAjXHGedkcf29GYt0xiezmYfaA7gqxhGlsS37M5J-oNtNp1WzIdU_EMuOsg1VCQnndrmnZEYwP2wQQ7iBXSFU8gZ6XpZjrbqnNilCr58zrIBZE_70oxHl2RzVIbHWZHHA5DVpg9j12wSzsHSumgbHcqjuET"/>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold tracking-wider uppercase">New Balance</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                  FuelCell Rebel v4
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Men's Fast Tempo Road Shoe</p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/20">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$140</span>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-[11px] text-on-surface-variant">3 Colors</span>
+<div class="flex -space-x-1 ml-1">
+<span class="w-2.5 h-2.5 rounded-full bg-black ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-lime-400 ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-white ring-1 ring-white"></span>
+</div>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 8: Adidas Adizero Boston 12 -->
+<article class="group relative flex flex-col bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-200">
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-surface-container-lowest/80 backdrop-blur-xs border border-outline-variant/30 flex items-center justify-center text-on-surface-variant hover:text-error hover:scale-105 transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden flex items-center justify-center p-4">
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-300" data-alt="Adidas Adizero Boston 12 marathon training running shoe in core black with carbon fiber energy rods hint and clean Lightstrike Pro dual-foam sole. Studio e-commerce presentation with soft natural illumination on seamless surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaiXdfUj01RcyONCHYTbPOWqgIVhCDuVuYDhrXHzL0NX-LhtlQaJ9azVoTNTJ7Q5aei1GRGsnWZR4sMvPkYEiQB6OUWa-L3BdzvAa2RCn7aCNgOKz-qkiXDQnU_FYFGRAvyjrcm0QY2Q8WWUi7ZwzlKetqyIdKTU5ibfEYqJcfAtLSjP_3jqae6QP-uLRWHDG3syl1_8R6KHjka7IePiKlKqmg4TX5-YGjntKwzrA8XR7Pvc2eS2kH"/>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold tracking-wider uppercase">Adidas</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold group-hover:text-primary transition-colors line-clamp-1">
+                  Adizero Boston 12
+                </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Men's Mid-to-Long Distance</p>
+</div>
+<div class="pt-space-xs flex items-center justify-between border-t border-outline-variant/20">
+<span class="font-headline-md text-headline-md font-bold text-on-surface">$160</span>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-[11px] text-on-surface-variant">2 Colors</span>
+<div class="flex -space-x-1 ml-1">
+<span class="w-2.5 h-2.5 rounded-full bg-black ring-1 ring-white"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-sky-300 ring-1 ring-white"></span>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination & Load More Horizon -->
+<div class="mt-space-xl pt-space-lg border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Showing <strong class="font-semibold text-on-surface">8</strong> of <strong class="font-semibold text-on-surface">24</strong> matched running shoes
+          </p>
+<div class="flex items-center gap-space-xs">
+<button class="p-2 rounded border border-outline-variant/50 text-outline cursor-not-allowed opacity-50" disabled="" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded bg-primary text-on-primary font-label-sm text-label-sm font-semibold flex items-center justify-center" type="button">1</button>
+<button class="w-8 h-8 rounded hover:bg-surface-container border border-outline-variant/50 text-on-surface font-label-sm text-label-sm font-semibold flex items-center justify-center transition-colors" type="button">2</button>
+<button class="w-8 h-8 rounded hover:bg-surface-container border border-outline-variant/50 text-on-surface font-label-sm text-label-sm font-semibold flex items-center justify-center transition-colors" type="button">3</button>
+<button class="p-2 rounded border border-outline-variant/50 text-on-surface hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low border-t border-outline-variant/30 pt-space-xl pb-space-xl"><div class="max-w-7xl mx-auto px-margin grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl mb-space-xl"><div class="lg:col-span-2 space-y-space-md"><span class="font-headline-lg text-headline-lg font-bold tracking-widest text-on-surface uppercase">LIFESTYLE</span><p class="font-body-md text-body-md text-on-surface-variant max-w-sm leading-relaxed">Curating timeless modern aesthetics, sustainable apparel, and high-performance essentials engineered for purposeful daily living.</p><div class="pt-space-xs"><span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider block mb-space-xs">Join The Collector Circle</span><form class="flex max-w-md gap-space-xs"><input class="flex-1 bg-surface-container-lowest border border-outline-variant rounded-lg px-space-md py-space-xs font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary" placeholder="Enter your email address" type="email"/><button class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-lg py-space-xs rounded-lg transition-colors uppercase tracking-wider" type="button">Subscribe</button></form></div></div><div class="space-y-space-sm"><h4 class="font-label-md text-label-md font-semibold text-on-surface uppercase tracking-wider">Customer Care</h4><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-on-surface transition-colors" data-path="shipping-and-delivery" href="#">Shipping &amp; Delivery</a></li><li><a class="hover:text-on-surface transition-colors" data-path="returns-and-exchanges" href="#">Returns &amp; Exchanges</a></li><li><a class="hover:text-on-surface transition-colors" data-path="order-tracking" href="#">Order Tracking</a></li><li><a class="hover:text-on-surface transition-colors" data-path="faqs" href="#">FAQs &amp; Support</a></li><li><a class="hover:text-on-surface transition-colors" data-path="size-guide" href="#">Size Guide</a></li></ul></div><div class="space-y-space-sm"><h4 class="font-label-md text-label-md font-semibold text-on-surface uppercase tracking-wider">Explore</h4><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-on-surface transition-colors" data-path="new-arrivals" href="#">New Arrivals</a></li><li><a class="hover:text-on-surface transition-colors" data-path="men-collection" href="#">Men's Wardrobe</a></li><li><a class="hover:text-on-surface transition-colors" data-path="women-collection" href="#">Women's Wardrobe</a></li><li><a class="hover:text-on-surface transition-colors" data-path="footwear" href="#">Footwear Lab</a></li><li><a class="hover:text-on-surface transition-colors" data-path="accessories" href="#">Objects &amp; Accessories</a></li></ul></div><div class="space-y-space-sm"><h4 class="font-label-md text-label-md font-semibold text-on-surface uppercase tracking-wider">Region &amp; Currency</h4><div class="space-y-space-xs"><div class="flex items-center gap-space-xs p-space-xs bg-surface-container-lowest border border-outline-variant rounded-lg"><span class="material-symbols-outlined text-on-surface-variant text-[18px]">language</span><select class="bg-transparent font-body-sm text-body-sm text-on-surface focus:outline-none w-full cursor-pointer"><option value="US">United States (USD $)</option><option value="CA">Canada (CAD $)</option><option value="UK">United Kingdom (GBP £)</option><option value="EU">European Union (EUR €)</option></select></div><p class="font-body-sm text-body-sm text-on-surface-variant/80 pt-space-xs">Duties &amp; local taxes calculated smoothly at checkout.</p></div></div></div><div class="max-w-7xl mx-auto px-margin pt-space-lg border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-space-md"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2025 LIFESTYLE Inc. All rights reserved. Mastercrafted catalog.</p><div class="flex items-center gap-space-md text-on-surface-variant font-label-sm text-label-sm"><span>VISA</span><span>MASTERCARD</span><span>AMEX</span><span>APPLE PAY</span><span>PAYPAL</span></div></div></footer></body></html>

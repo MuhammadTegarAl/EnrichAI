@@ -1,0 +1,146 @@
+{
+  "schema_version": "catalog-enrich-v1",
+  "sku": "NIKE-PEGASUS-41-BLK",
+  "title": "Nike Pegasus 41 Men's Road Running Shoes",
+  "brand": "Nike",
+  "category": "footwear",
+  "product_type": "Running Shoes",
+  "description": "Nike Pegasus 41 Men's Road Running Shoes features a streamlined low-top silhouette, a lace-up closure, and a versatile black colorway for your everyday rotation.",
+  "images": [
+    "/assets/asset-1.webp",
+    "/assets/asset-2.webp",
+    "/assets/asset-3.webp",
+    "/assets/asset-4.webp"
+  ],
+  "price": {
+    "amount": 140,
+    "currency": "USD"
+  },
+  "attributes": {
+    "product_type": "Running Shoes",
+    "target_gender": "Male",
+    "age_group": "Adult",
+    "primary_color": "Black",
+    "pattern": "Solid",
+    "style_aesthetic": [
+      "Sporty"
+    ],
+    "activity": [
+      "Running"
+    ]
+  },
+  "footwear": {
+    "shoe_height": "Low Top",
+    "closure_type": [
+      "Lace-up"
+    ],
+    "upper_material": [
+      "Mesh"
+    ],
+    "surface_terrain": [
+      "Road"
+    ]
+  },
+  "seo": {
+    "meta_title": "Nike Pegasus 41 Men's Road Running Shoes",
+    "meta_description": "Nike Pegasus 41 Men's Road Running Shoes features a streamlined low-top silhouette, a lace-up closure, and a versatile black colorway for your everyday rotation",
+    "slug": "nike-pegasus-41-men-s-road-running-shoes"
+  },
+  "status": "approved",
+  "enrichment": {
+    "provider": "mock",
+    "approved_at": "2026-09-16T07:41:25.782Z",
+    "provenance": {
+      "description": {
+        "policy": "SOURCE_PREFERRED",
+        "confidence": 0.96,
+        "evidence": "Mock description based on title and demo fixture.",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      },
+      "product_type": {
+        "policy": "VISUAL_INFERENCE_ALLOWED",
+        "confidence": 0.97,
+        "evidence": "Demo product title: Nike Pegasus 41 Men's Road Running Shoes",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      },
+      "target_gender": {
+        "policy": "SOURCE_PREFERRED",
+        "confidence": 0.97,
+        "evidence": "Demo product title: Nike Pegasus 41 Men's Road Running Shoes",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      },
+      "age_group": {
+        "policy": "SOURCE_PREFERRED",
+        "confidence": 0.97,
+        "evidence": "Demo product title: Nike Pegasus 41 Men's Road Running Shoes",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      },
+      "primary_color": {
+        "policy": "VISUAL_INFERENCE_ALLOWED",
+        "confidence": 0.97,
+        "evidence": "Mock visual fixture; reviewed by catalog operator",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      },
+      "pattern": {
+        "policy": "VISUAL_INFERENCE_ALLOWED",
+        "confidence": 0.97,
+        "evidence": "Mock visual fixture; reviewed by catalog operator",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      },
+      "style_aesthetic": {
+        "policy": "VISUAL_INFERENCE_ALLOWED",
+        "confidence": 0.97,
+        "evidence": "Mock visual fixture; reviewed by catalog operator",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      },
+      "activity": {
+        "policy": "SOURCE_PREFERRED",
+        "confidence": 0.97,
+        "evidence": "Demo product title: Nike Pegasus 41 Men's Road Running Shoes",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      },
+      "shoe_height": {
+        "policy": "VISUAL_INFERENCE_ALLOWED",
+        "confidence": 0.97,
+        "evidence": "Mock visual fixture; reviewed by catalog operator",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      },
+      "closure_type": {
+        "policy": "VISUAL_INFERENCE_ALLOWED",
+        "confidence": 0.97,
+        "evidence": "Mock visual fixture; reviewed by catalog operator",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      },
+      "upper_material": {
+        "policy": "SOURCE_PREFERRED",
+        "confidence": 0.78,
+        "evidence": "Mock visual fixture; reviewed by catalog operator",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      },
+      "surface_terrain": {
+        "policy": "SOURCE_PREFERRED",
+        "confidence": 0.78,
+        "evidence": "Mock visual fixture; reviewed by catalog operator",
+        "method": "human_approved",
+        "approved_at": "2026-09-16T07:41:25.782Z"
+      }
+    }
+  },
+  "pending_fields": [
+    "secondary_color",
+    "water_protection",
+    "cushioning_level",
+    "drop_height"
+  ]
+}

@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container": "#eaedff", "surface-container-low": "#f2f3ff", "surface-container-high": "#e2e7ff", "inverse-primary": "#b8c4ff", "primary-fixed": "#dde1ff", "on-background": "#131b2e", "outline-variant": "#c4c5d5", "on-secondary-fixed-variant": "#5a00c6", "primary": "#00288e", "surface": "#faf8ff", "surface-tint": "#3755c3", "tertiary-fixed": "#85f8c4", "inverse-on-surface": "#eef0ff", "on-primary": "#ffffff", "tertiary-fixed-dim": "#68dba9", "inverse-surface": "#283044", "on-tertiary-container": "#5bcf9e", "on-error": "#ffffff", "on-secondary-container": "#fffbff", "on-primary-fixed": "#001453", "on-tertiary-fixed-variant": "#005137", "background": "#faf8ff", "error": "#ba1a1a", "tertiary": "#003d28", "on-secondary": "#ffffff", "secondary-container": "#8a4cfc", "surface-container-highest": "#dae2fd", "secondary": "#712ae2", "error-container": "#ffdad6", "on-surface": "#131b2e", "surface-dim": "#d2d9f4", "outline": "#757684", "on-primary-container": "#a8b8ff", "surface-variant": "#dae2fd", "on-tertiary-fixed": "#002114", "on-secondary-fixed": "#25005a", "secondary-fixed-dim": "#d2bbff", "surface-bright": "#faf8ff", "secondary-fixed": "#eaddff", "surface-container-lowest": "#ffffff", "on-error-container": "#93000a", "primary-fixed-dim": "#b8c4ff", "on-tertiary": "#ffffff", "on-primary-fixed-variant": "#173bab", "tertiary-container": "#00563a", "on-surface-variant": "#444653", "primary-container": "#1e40af" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "gutter-compact": "0.5rem", "space-md": "0.75rem", "space-sm": "0.5rem", "space-lg": "1.25rem", "gutter": "1rem", "space-xl": "2rem", "margin": "1.5rem", "margin-compact": "1rem", "space-xs": "0.25rem" }, "fontFamily": { "headline-lg": [ "Inter" ], "body-md": [ "Inter" ], "headline-xl": [ "Inter" ], "label-md": [ "Inter" ], "code-sm": [ "JetBrains Mono" ], "body-lg": [ "Inter" ], "body-sm": [ "Inter" ], "label-sm": [ "Inter" ], "headline-md": [ "Inter" ] }, "fontSize": { "headline-lg": [ "20px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "body-md": [ "13px", { "lineHeight": "18px", "fontWeight": "400" } ], "headline-xl": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-md": [ "13px", { "lineHeight": "18px", "fontWeight": "500" } ], "code-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "400" } ], "body-lg": [ "15px", { "lineHeight": "22px", "fontWeight": "400" } ], "body-sm": [ "12px", { "lineHeight": "16px", "fontWeight": "400" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" } ], "headline-md": [ "16px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-64 bg-surface-container-lowest border-r border-outline-variant/40 z-50 flex flex-col justify-between select-none"><div class="flex flex-col flex-1 min-h-0"><div class="h-14 px-margin-compact flex items-center justify-between border-b border-outline-variant/30"><div class="flex items-center gap-space-sm"><img alt="Catalog Enrich AI Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1VbECd1r6GfpGUQxCFZKkVXH04I0R6Dgc6d9SPnIkS5Szd-0U60XwI2fVlsiy58YfeEMuoGZlzfWplqVvFHc6y0g8zTJcsqBk2i3Q47hObtPLYTezXFRxZ7cnf2vA13R1BRWxIwVBoGNr8M1xzEYl9RfHrebJXhgmE2ZyWh7d9UPelDSgLU3tKtHtZDNa83-LpqF5M435CM6eJ4rB29-ScAJF48uc-JwMkghBL2pexc0etUSHhsPbdOXQ"/><div class="flex flex-col leading-none"><span class="font-headline-md text-headline-md text-primary font-bold tracking-tight">Catalog Enrich</span><span class="font-label-sm text-label-sm text-outline mt-0.5">v2.4 Enterprise</span></div></div></div><div class="flex-1 overflow-y-auto py-space-sm px-space-sm space-y-space-md"><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-outline uppercase tracking-wider">Catalog</div><nav class="space-y-0.5" data-active-classes="bg-primary text-on-primary font-medium shadow-sm"><a class="flex items-center justify-between px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="products" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">inventory_2</span><span>Products</span></div><span class="font-code-sm text-code-sm px-1.5 py-0.5 rounded-full bg-surface-container-high text-on-surface font-medium">1,420</span></a><a aria-current="page" class="flex items-center gap-space-sm px-space-sm py-1.5 rounded transition-colors bg-primary text-on-primary font-medium shadow-sm" data-path="add-product" href="#"><span class="material-symbols-outlined text-[18px]">add_box</span><span>Add Product</span></a></nav></div><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-secondary uppercase tracking-wider flex items-center justify-between"><span>AI Enrichment</span><span class="material-symbols-outlined text-[14px] text-secondary">auto_awesome</span></div><nav class="space-y-0.5" data-active-classes="bg-secondary-container text-on-secondary-container font-medium"><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="enrichment-workspace" href="#"><span class="material-symbols-outlined text-[18px]">temp_preferences_custom</span><span>Enrichment Workspace</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="enrichment-history" href="#"><span class="material-symbols-outlined text-[18px]">history_toggle_off</span><span>Enrichment History</span></a></nav></div><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-outline uppercase tracking-wider">Data</div><nav class="space-y-0.5" data-active-classes="bg-primary text-on-primary font-medium"><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="backend-overview" href="#"><span class="material-symbols-outlined text-[18px]">data_object</span><span>Backend Overview</span></a></nav></div><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-outline uppercase tracking-wider">Customer Experience</div><nav class="space-y-0.5" data-active-classes="bg-primary text-on-primary font-medium"><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="product-listing-preview" href="#"><span class="material-symbols-outlined text-[18px]">view_kanban</span><span>Product Listing Preview</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="search-preview" href="#"><span class="material-symbols-outlined text-[18px]">manage_search</span><span>Search Preview</span></a></nav></div><div class="space-y-1"><div class="px-space-sm py-1 font-label-sm text-label-sm text-outline uppercase tracking-wider">Settings</div><nav class="space-y-0.5" data-active-classes="bg-primary text-on-primary font-medium"><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="attribute-taxonomy" href="#"><span class="material-symbols-outlined text-[18px]">account_tree</span><span>Attribute Taxonomy</span></a><a class="flex items-center gap-space-sm px-space-sm py-1.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-md text-label-md" data-path="ai-configuration" href="#"><span class="material-symbols-outlined text-[18px]">tune</span><span>AI Configuration</span></a></nav></div></div></div><div class="p-space-sm border-t border-outline-variant/40 bg-surface-container-low/40"><div class="flex items-center justify-between p-space-sm rounded bg-surface-container-lowest border border-outline-variant/30"><div class="flex items-center gap-space-sm min-w-0"><div class="relative flex-shrink-0"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-tertiary-fixed border-2 border-surface-container-lowest"></span></div><div class="min-w-0 flex-1"><div class="font-label-md text-label-md text-on-surface font-semibold truncate leading-tight">Sarah Jenkins</div><div class="font-body-sm text-body-sm text-outline truncate leading-tight">Catalog Lead</div></div></div><div class="flex items-center gap-1"><button class="p-1 text-outline hover:text-on-surface rounded transition-colors" title="Switch Tenant" type="button"><span class="material-symbols-outlined text-[18px]">swap_horiz</span></button><button class="p-1 text-outline hover:text-on-surface rounded transition-colors" title="Settings" type="button"><span class="material-symbols-outlined text-[18px]">settings</span></button></div></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-14 bg-surface-container-lowest border-b border-outline-variant/40 z-40 px-margin-compact flex items-center justify-between"><div class="flex items-center gap-space-md"><nav class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant"><a class="hover:text-primary transition-colors" href="#">Catalog</a><span class="text-outline-variant">/</span><a class="hover:text-primary transition-colors" href="#">Products</a><span class="text-outline-variant">/</span><span class="text-on-surface font-semibold truncate max-w-[200px]">Nike Pegasus 41</span></nav><span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm font-semibold bg-surface-container-high text-primary tracking-wide uppercase border border-outline-variant/30">Prototype</span></div><div class="w-1/3 max-w-md relative"><div class="absolute inset-y-0 left-0 pl-2.5 flex items-center pointer-events-none text-outline"><span class="material-symbols-outlined text-[18px]">search</span></div><input class="w-full h-8 pl-8 pr-14 bg-surface-container-low border border-outline-variant/50 rounded font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary" placeholder="Search products, attributes, SKUs..." type="text"/><div class="absolute inset-y-0 right-0 pr-2 flex items-center pointer-events-none"><kbd class="font-code-sm text-code-sm bg-surface-container-highest px-1.5 py-0.5 rounded text-on-surface-variant border border-outline-variant/40">Cmd+K</kbd></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-sm border-r border-outline-variant/40 pr-space-md"><span class="font-label-sm text-label-sm text-outline uppercase">Enrichment Pipeline:</span><span class="inline-flex items-center gap-1 font-label-md text-label-md text-tertiary font-medium"><span class="w-2 h-2 rounded-full bg-tertiary-fixed"></span> 99.4% Valid</span></div><div class="relative"><button class="p-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low rounded transition-colors relative" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error ring-2 ring-surface-container-lowest"></span></button></div><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden lg:flex flex-col text-right leading-none"><span class="font-label-md text-label-md text-on-surface font-semibold">Catalog Operator</span><span class="font-label-sm text-label-sm text-outline mt-0.5">Senior Specialist</span></div></div></div></header><main class="w-full pt-14 px-margin bg-background min-h-screen"><div class="flex flex-col w-full pb-16 space-y-space-lg">
+<!-- Top Breadcrumb & Actions Bar -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm pt-space-xs">
+<div class="flex flex-col space-y-0.5">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm text-outline uppercase tracking-wider">
+<span>Data</span>
+<span class="text-outline-variant">/</span>
+<span class="text-primary font-semibold">Backend Product Data</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface font-semibold tracking-tight">Backend Product Data</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Structured product information generated from approved catalog data.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-on-surface-variant font-label-md text-label-md shadow-sm hover:bg-surface-container-low hover:text-on-surface transition-all active:scale-[0.98]" id="copyJsonTopBtn" type="button">
+<span class="material-symbols-outlined text-[17px] text-outline">content_copy</span>
+<span id="copyJsonTopText">Copy JSON</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md shadow-sm hover:bg-primary-container transition-all active:scale-[0.98]" id="downloadJsonBtn" type="button">
+<span class="material-symbols-outlined text-[17px]">download</span>
+<span>Download JSON</span>
+</button>
+</div>
+</div>
+<!-- Compact Product Summary Card -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm p-space-md flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="relative w-16 h-16 rounded-lg bg-surface-container-low flex-shrink-0 overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover object-center" data-alt="Editorial studio photograph of Nike Pegasus 41 road running shoe in sleek black engineered mesh with stark white sole and reflective swoosh details on clean neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4AGG3YOAB282xPJZJnDhUmWnR42YLS6cmSu_Xx010kDaJT8oTRCfSJ065_byNfJd7b0OtfCtnKYcyqV4Gi2-iIFYxlI2TWcnZHziVQvPo7zW8ksyNkrckiSvi21MCN2kdsIl4aD3Syp1noGLCy9CzHyRJbz42lOC5f2M3UgaisiumLEx_LoMWGX0m94gN92GSZjAlIC-Iy7iu66s5RiWAAurBN6MPiZpK9oitjBCyACevQF0nQVaO"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/10 via-transparent to-transparent pointer-events-none"></div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex flex-wrap items-center gap-2 mb-1">
+<h2 class="font-headline-md text-headline-md text-on-surface truncate font-semibold">Nike Pegasus 41 Men's Road Running Shoes</h2>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px] text-secondary">auto_awesome</span>
+            AI Enriched &amp; Approved
+          </span>
+</div>
+<div class="flex flex-wrap items-center gap-x-space-md gap-y-1 font-body-sm text-body-sm text-on-surface-variant">
+<span class="font-code-sm text-code-sm text-primary font-medium">SKU: NIKE-PEGASUS-41-BLK</span>
+<span class="text-outline-variant">•</span>
+<span>Brand: <strong class="text-on-surface font-medium">Nike</strong></span>
+<span class="text-outline-variant">•</span>
+<span>Category: <strong class="text-on-surface font-medium">Footwear</strong></span>
+<span class="text-outline-variant">•</span>
+<span>Type: <strong class="text-on-surface font-medium">Running Shoes</strong></span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-md self-end lg:self-center flex-shrink-0 pt-2 lg:pt-0">
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed/30 text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span>
+        Catalog Status: Ready
+      </div>
+<div class="flex items-center gap-1 text-outline font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px]">schedule</span>
+<span>Updated just now</span>
+</div>
+</div>
+</div>
+<!-- Data Flow Summary Pipeline -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm px-space-md py-space-sm flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm text-outline uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px] text-primary">linear_scale</span>
+<span>Lifecycle Pipeline</span>
+</div>
+<div class="flex items-center overflow-x-auto py-1 gap-2 sm:gap-3 text-nowrap">
+<!-- Step 1 -->
+<div class="flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm font-medium">
+<span class="w-5 h-5 rounded-full bg-tertiary-fixed/40 text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span>Catalog Editor</span>
+</div>
+<span class="material-symbols-outlined text-[15px] text-outline-variant">chevron_right</span>
+<!-- Step 2 -->
+<div class="flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm font-medium">
+<span class="w-5 h-5 rounded-full bg-tertiary-fixed/40 text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span>Multimodal AI Enrichment</span>
+</div>
+<span class="material-symbols-outlined text-[15px] text-outline-variant">chevron_right</span>
+<!-- Step 3 -->
+<div class="flex items-center gap-1.5 text-tertiary font-label-sm text-label-sm font-medium">
+<span class="w-5 h-5 rounded-full bg-tertiary-fixed/40 text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span>Human Review &amp; Approval</span>
+</div>
+<span class="material-symbols-outlined text-[15px] text-outline-variant">chevron_right</span>
+<!-- Step 4 (Active Master State) -->
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+<span>Structured Product Data</span>
+</div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-secondary">sync_alt</span>
+      Ready for sync with API &amp; Downstream Services
+    </span>
+</div>
+<!-- Main Split Canvas -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Left Column: Structured Data Summary -->
+<div class="lg:col-span-6 flex flex-col space-y-space-md">
+<!-- Card 1: Core Product Data -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm p-space-md flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">Core Product Data</h3>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase font-medium">Master PIM Record</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm font-body-sm text-body-sm">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline mb-0.5">Product Title</span>
+<span class="text-on-surface font-semibold">Nike Pegasus 41 Men's Road Running Shoes</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline mb-0.5">Brand Identity</span>
+<span class="text-on-surface font-semibold">Nike Inc.</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline mb-0.5">SKU Designation</span>
+<span class="font-code-sm text-code-sm text-primary font-medium">NIKE-PEGASUS-41-BLK</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline mb-0.5">Primary Taxonomy</span>
+<span class="text-on-surface font-semibold">Footwear › Running Shoes</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col sm:col-span-2">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline mb-0.5">Channel Operational Status</span>
+<span class="text-on-surface font-medium">Enabled for global retail distribution</span>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed/30 text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+                ACTIVE (TRUE)
+              </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: Enriched Attributes (Approved) -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm p-space-md flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">Enriched Attributes (Approved)</h3>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-semibold">
+            10 Structured Attributes
+          </span>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 font-body-sm text-body-sm">
+<div class="p-2 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Target Gender</span>
+<span class="text-on-surface font-medium mt-0.5">Male</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Age Group</span>
+<span class="text-on-surface font-medium mt-0.5">Adult</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Primary Color</span>
+<span class="text-on-surface font-medium mt-0.5 flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-on-surface inline-block"></span>
+              Black
+            </span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Secondary Color</span>
+<span class="text-on-surface font-medium mt-0.5 flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-surface-container-lowest inline-block shadow-sm"></span>
+              White
+            </span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Visual Pattern</span>
+<span class="text-on-surface font-medium mt-0.5">Solid</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline">Primary Material</span>
+<span class="text-on-surface font-medium mt-0.5">Engineered Mesh</span>
+</div>
+</div>
+<div class="pt-2">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block mb-2">Footwear Specific Specs</span>
+<div class="grid grid-cols-3 gap-2.5">
+<div class="p-2 rounded-lg bg-surface-container-high/60 flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Shoe Height</span>
+<span class="text-on-surface font-semibold mt-0.5">Low Top</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-high/60 flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Closure Type</span>
+<span class="text-on-surface font-semibold mt-0.5">Lace-up</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container-high/60 flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Terrain</span>
+<span class="text-on-surface font-semibold mt-0.5">Road</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 pt-1 flex-wrap">
+<span class="font-label-sm text-label-sm text-outline">Taxonomy Tags:</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm">sporty</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm">performance</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm">running</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm">daily-trainer</span>
+</div>
+</div>
+<!-- Card 3: Content & SEO Data -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm p-space-md flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">Content &amp; SEO Metadata</h3>
+</div>
+<span class="font-label-sm text-label-sm text-outline uppercase font-medium">Search Ready</span>
+</div>
+<div class="flex flex-col space-y-2">
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline mb-1">Generated Product Narrative</span>
+<p class="font-body-sm text-body-sm text-on-surface leading-relaxed">
+              The Nike Pegasus 41 Men's Road Running Shoes combine responsive cushioning with a lightweight breathable upper designed for everyday road running, balancing durability with instantaneous energy return.
+            </p>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col space-y-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Meta Title</span>
+<span class="font-code-sm text-code-sm text-tertiary font-medium">48 / 60 chars</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface font-medium">Nike Pegasus 41 Men's Running Shoes - Black</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col space-y-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline">Meta Description</span>
+<span class="font-code-sm text-code-sm text-tertiary font-medium">151 / 160 chars</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface leading-normal">
+              Shop Nike Pegasus 41 Men's Road Running Shoes in black. Engineered mesh upper, responsive cushioning, and durable road traction for performance training.
+            </span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-outline mb-0.5">Canonical URL Slug</span>
+<span class="font-code-sm text-code-sm text-primary font-medium">/products/nike-pegasus-41-mens-running-shoes-black</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Syntax-Highlighted JSON Preview -->
+<div class="lg:col-span-6 flex flex-col">
+<div class="rounded-xl bg-inverse-surface text-inverse-on-surface shadow-md overflow-hidden flex flex-col h-full">
+<!-- JSON Card Header -->
+<div class="px-space-md py-3 bg-inverse-surface flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-2.5">
+<span class="w-3 h-3 rounded-full bg-error/80 inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-secondary-fixed-dim/80 inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-tertiary-fixed/80 inline-block"></span>
+<span class="font-label-md text-label-md text-inverse-on-surface font-medium ml-2">Structured JSON Payload</span>
+<span class="font-code-sm text-code-sm px-2 py-0.5 rounded bg-surface-container-highest/20 text-inverse-primary">Schema.org / Footwear_v3.2</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="px-2 py-1 rounded text-surface-dim hover:text-inverse-on-surface hover:bg-surface-container-highest/10 transition-colors font-label-sm text-label-sm" id="toggleExpandBtn" type="button">
+              Wrap Text
+            </button>
+<button class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-secondary text-on-secondary font-label-sm text-label-sm shadow-sm hover:bg-secondary-container transition-all" id="copyPayloadBtn" type="button">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span id="copyPayloadText">Copy Payload</span>
+</button>
+</div>
+</div>
+<!-- Code Block Canvas -->
+<div class="relative flex-1 overflow-x-auto p-space-md font-code-sm text-code-sm leading-relaxed select-text" id="jsonContainer">
+<div class="flex">
+<!-- Line Numbers -->
+<div class="select-none pr-space-md text-outline/50 text-right flex flex-col font-code-sm text-code-sm">
+<span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span><span>09</span><span>10</span>
+<span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span>
+<span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span>
+<span>31</span><span>32</span><span>33</span><span>34</span><span>35</span><span>36</span><span>37</span><span>38</span>
+</div>
+<!-- Syntax Colored Lines -->
+<pre class="flex-1 overflow-x-auto text-inverse-on-surface font-code-sm text-code-sm"><code id="rawCode">{
+  <span class="text-primary-fixed">"sku"</span>: <span class="text-tertiary-fixed">"NIKE-PEGASUS-41-BLK"</span>,
+  <span class="text-primary-fixed">"title"</span>: <span class="text-tertiary-fixed">"Nike Pegasus 41 Men's Road Running Shoes"</span>,
+  <span class="text-primary-fixed">"brand"</span>: <span class="text-tertiary-fixed">"Nike"</span>,
+  <span class="text-primary-fixed">"category"</span>: <span class="text-tertiary-fixed">"footwear"</span>,
+  <span class="text-primary-fixed">"product_type"</span>: <span class="text-tertiary-fixed">"running_shoes"</span>,
+  <span class="text-primary-fixed">"description"</span>: <span class="text-tertiary-fixed">"The Nike Pegasus 41 Men's Road Running Shoes combine responsive cushioning with a lightweight breathable upper designed for everyday road running."</span>,
+  <span class="text-primary-fixed">"images"</span>: [
+    <span class="text-tertiary-fixed">"pegasus41_lateral.webp"</span>,
+    <span class="text-tertiary-fixed">"pegasus41_top.webp"</span>,
+    <span class="text-tertiary-fixed">"pegasus41_sole.webp"</span>
+  ],
+  <span class="text-primary-fixed">"attributes"</span>: {
+    <span class="text-primary-fixed">"target_gender"</span>: <span class="text-tertiary-fixed">"male"</span>,
+    <span class="text-primary-fixed">"age_group"</span>: <span class="text-tertiary-fixed">"adult"</span>,
+    <span class="text-primary-fixed">"primary_color"</span>: <span class="text-tertiary-fixed">"black"</span>,
+    <span class="text-primary-fixed">"secondary_color"</span>: <span class="text-tertiary-fixed">"white"</span>,
+    <span class="text-primary-fixed">"pattern"</span>: <span class="text-tertiary-fixed">"solid"</span>,
+    <span class="text-primary-fixed">"primary_material"</span>: <span class="text-tertiary-fixed">"mesh"</span>,
+    <span class="text-primary-fixed">"style_aesthetic"</span>: [
+      <span class="text-tertiary-fixed">"sporty"</span>,
+      <span class="text-tertiary-fixed">"performance"</span>
+    ],
+    <span class="text-primary-fixed">"activity"</span>: [
+      <span class="text-tertiary-fixed">"running"</span>
+    ]
+  },
+  <span class="text-primary-fixed">"footwear"</span>: {
+    <span class="text-primary-fixed">"footwear_type"</span>: <span class="text-tertiary-fixed">"running_shoes"</span>,
+    <span class="text-primary-fixed">"shoe_height"</span>: <span class="text-tertiary-fixed">"low_top"</span>,
+    <span class="text-primary-fixed">"closure_type"</span>: <span class="text-tertiary-fixed">"lace_up"</span>,
+    <span class="text-primary-fixed">"upper_material"</span>: <span class="text-tertiary-fixed">"mesh"</span>,
+    <span class="text-primary-fixed">"surface_terrain"</span>: <span class="text-tertiary-fixed">"road"</span>
+  },
+  <span class="text-primary-fixed">"seo"</span>: {
+    <span class="text-primary-fixed">"meta_title"</span>: <span class="text-tertiary-fixed">"Nike Pegasus 41 Men's Running Shoes - Black"</span>,
+    <span class="text-primary-fixed">"meta_description"</span>: <span class="text-tertiary-fixed">"Shop Nike Pegasus 41 Men's Road Running Shoes in black..."</span>,
+    <span class="text-primary-fixed">"slug"</span>: <span class="text-tertiary-fixed">"nike-pegasus-41-mens-running-shoes-black"</span>
+  },
+  <span class="text-primary-fixed">"enabled"</span>: <span class="text-secondary-fixed">true</span>
+}</code></pre>
+</div>
+</div>
+<!-- Terminal Status Bar -->
+<div class="px-space-md py-2 bg-inverse-surface/80 flex items-center justify-between font-code-sm text-code-sm text-surface-dim">
+<div class="flex items-center gap-2">
+<span class="inline-block w-2 h-2 rounded-full bg-tertiary-fixed"></span>
+<span>UTF-8 • RFC 8259 Compliant</span>
+</div>
+<span>1.84 KB • Verified Payload</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Search & Faceted Filtering Highlight Banner (Bridge to CX) -->
+<div class="rounded-xl bg-gradient-to-r from-surface-container-high via-surface-container to-surface-container-low p-space-md shadow-sm">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col space-y-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-primary">filter_alt</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">Query Resolution &amp; Facet Mapping</h3>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+            Direct Match • 100% Facet Precision
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Simulated storefront interaction when a customer searches: 
+          <span class="font-code-sm text-code-sm px-1.5 py-0.5 rounded bg-surface-container-lowest text-on-surface font-semibold">"black men's running shoes"</span>
+</p>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest shadow-sm text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+<span>Gender: <strong class="text-primary">Male</strong></span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest shadow-sm text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+<span>Primary Color: <strong class="text-primary">Black</strong></span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest shadow-sm text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+<span>Activity: <strong class="text-primary">Running</strong></span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest shadow-sm text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span>
+<span>Type: <strong class="text-primary">Running Shoes</strong></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Downstream Consumption & Omnichannel Value Section -->
+<div class="flex flex-col space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-primary">hub</span>
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">Where This Data Can Be Used</h3>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Omnichannel Synchronizations</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Card 1 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm p-space-md flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="space-y-2">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[20px]">web</span>
+</div>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold">Consumer Frontend</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Display richer product specifications, dynamic badging, and high-fidelity algorithmic descriptions.
+          </p>
+</div>
+<div class="pt-3 font-label-sm text-label-sm text-primary font-medium flex items-center gap-1">
+<span>PDP &amp; PLP Hydrated</span>
+<span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm p-space-md flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="space-y-2">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">manage_search</span>
+</div>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold">Search &amp; Filtering</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Enable instant faceted filtering, natural language conversational query relevance, and zero-null results.
+          </p>
+</div>
+<div class="pt-3 font-label-sm text-label-sm text-secondary font-medium flex items-center gap-1">
+<span>Algolia / Elasticsearch Index</span>
+<span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm p-space-md flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="space-y-2">
+<div class="w-9 h-9 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</div>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold">Product Feeds</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Auto-generate Google Merchant Center, TikTok Shop, and global retail partner sync manifests.
+          </p>
+</div>
+<div class="pt-3 font-label-sm text-label-sm text-tertiary font-medium flex items-center gap-1">
+<span>Feed Spec Validated</span>
+<span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm p-space-md flex flex-col justify-between hover:shadow-md transition-shadow">
+<div class="space-y-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">integration_instructions</span>
+</div>
+<h4 class="font-label-md text-label-md text-on-surface font-semibold">Third-Party Integrations</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Expose normalized GraphQL &amp; REST payloads for SAP ERP, Manhattan WMS, and franchise distributors.
+          </p>
+</div>
+<div class="pt-3 font-label-sm text-label-sm text-on-surface font-medium flex items-center gap-1">
+<span>Webhook Active</span>
+<span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Data Quality & Governance Footer Summary -->
+<div class="rounded-xl bg-surface-container-lowest shadow-sm p-space-md flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-space-lg">
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-space-lg flex-1">
+<!-- Completeness Metric Gauge -->
+<div class="flex items-center gap-space-md">
+<div class="relative w-14 h-14 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-container-high" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path class="text-tertiary-fixed-dim" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="89, 100" stroke-linecap="round" stroke-width="3.5"></path>
+</svg>
+<span class="absolute font-headline-md text-headline-md font-bold text-on-surface">89%</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Catalog Completeness</span>
+<span class="px-1.5 py-0.5 rounded bg-tertiary-fixed/30 text-on-tertiary-fixed font-code-sm text-code-sm font-bold">+47% Gain</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+<span>Pre-AI: <strong class="text-outline">42%</strong></span>
+<span class="text-outline-variant">→</span>
+<span>Post-AI &amp; Approval: <strong class="text-tertiary">89%</strong></span>
+</div>
+</div>
+</div>
+<div class="hidden sm:block w-px h-10 bg-outline-variant/30"></div>
+<!-- Governance Note -->
+<div class="flex items-start gap-space-sm flex-1 min-w-0">
+<div class="w-7 h-7 rounded-full bg-primary-fixed flex-shrink-0 flex items-center justify-center text-primary mt-0.5">
+<span class="material-symbols-outlined text-[17px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Technical Trust Safeguard</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-normal">
+            Only human-approved AI suggestions are compiled into this master payload. Unverified or refused attributes (such as midsole durometer specs) remain excluded until physical lab verification.
+          </p>
+</div>
+</div>
+</div>
+<!-- Quick Schema Badge -->
+<div class="flex items-center gap-2 self-start lg:self-center flex-shrink-0">
+<div class="px-3 py-1.5 rounded-lg bg-surface-container-low flex items-center gap-2 font-code-sm text-code-sm text-on-surface-variant">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+<span>Governance Policy: strict-enterprise-v2</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Inline Interaction Controller -->
+<script>
+  (function() {
+    const payloadText = JSON.stringify({
+      "sku": "NIKE-PEGASUS-41-BLK",
+      "title": "Nike Pegasus 41 Men's Road Running Shoes",
+      "brand": "Nike",
+      "category": "footwear",
+      "product_type": "running_shoes",
+      "description": "The Nike Pegasus 41 Men's Road Running Shoes combine responsive cushioning with a lightweight breathable upper designed for everyday road running.",
+      "images": [
+        "pegasus41_lateral.webp",
+        "pegasus41_top.webp",
+        "pegasus41_sole.webp"
+      ],
+      "attributes": {
+        "target_gender": "male",
+        "age_group": "adult",
+        "primary_color": "black",
+        "secondary_color": "white",
+        "pattern": "solid",
+        "primary_material": "mesh",
+        "style_aesthetic": [
+          "sporty",
+          "performance"
+        ],
+        "activity": [
+          "running"
+        ]
+      },
+      "footwear": {
+        "footwear_type": "running_shoes",
+        "shoe_height": "low_top",
+        "closure_type": "lace_up",
+        "upper_material": "mesh",
+        "surface_terrain": "road"
+      },
+      "seo": {
+        "meta_title": "Nike Pegasus 41 Men's Running Shoes - Black",
+        "meta_description": "Shop Nike Pegasus 41 Men's Road Running Shoes in black...",
+        "slug": "nike-pegasus-41-mens-running-shoes-black"
+      },
+      "enabled": true
+    }, null, 2);
+
+    function triggerCopy(btnEl, labelEl, initialLabel) {
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(payloadText).then(() => {
+        labelEl.textContent = "Copied!";
+        setTimeout(() => {
+          labelEl.textContent = initialLabel;
+        }, 1800);
+      });
+    }
+
+    const copyJsonTopBtn = document.getElementById('copyJsonTopBtn');
+    const copyJsonTopText = document.getElementById('copyJsonTopText');
+    if (copyJsonTopBtn && copyJsonTopText) {
+      copyJsonTopBtn.addEventListener('click', () => triggerCopy(copyJsonTopBtn, copyJsonTopText, "Copy JSON"));
+    }
+
+    const copyPayloadBtn = document.getElementById('copyPayloadBtn');
+    const copyPayloadText = document.getElementById('copyPayloadText');
+    if (copyPayloadBtn && copyPayloadText) {
+      copyPayloadBtn.addEventListener('click', () => triggerCopy(copyPayloadBtn, copyPayloadText, "Copy Payload"));
+    }
+
+    const downloadJsonBtn = document.getElementById('downloadJsonBtn');
+    if (downloadJsonBtn) {
+      downloadJsonBtn.addEventListener('click', () => {
+        const blob = new Blob([payloadText], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'NIKE-PEGASUS-41-BLK.backend.json';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+    }
+
+    const toggleExpandBtn = document.getElementById('toggleExpandBtn');
+    const rawCode = document.getElementById('rawCode');
+    let isWrapped = false;
+    if (toggleExpandBtn && rawCode) {
+      toggleExpandBtn.addEventListener('click', () => {
+        isWrapped = !isWrapped;
+        if (isWrapped) {
+          rawCode.classList.add('whitespace-pre-wrap');
+          toggleExpandBtn.textContent = 'Unwrap';
+        } else {
+          rawCode.classList.remove('whitespace-pre-wrap');
+          toggleExpandBtn.textContent = 'Wrap Text';
+        }
+      });
+    }
+  })();
+</script></main></div></body></html>
