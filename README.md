@@ -41,7 +41,7 @@ Use **Supabase Free**, **Gemini Developer API Free**, and the existing Vercel pr
 | `SUPABASE_SERVICE_ROLE_KEY` | Server service-role key from the project API settings |
 | `DEMO_ADMIN_PASSWORD` | A long random demo password (at least 24 characters) |
 | `GEMINI_API_KEY` | API key from an unbilled Gemini project |
-| `GEMINI_MODEL` | `gemini-2.5-flash-lite` (verify availability in your project's free tier) |
+| `GEMINI_MODEL` | `gemini-3.1-flash-lite` (verify availability in your project's free tier) |
 | `GEMINI_FREE_TIER_CONFIRMED` | `true` only after verifying that project's billing is disabled |
 
 4. Open **Connect workspace** and enter the demo password. This loads the shared server copy, replacing the browser draft. Use the same password on another device.
