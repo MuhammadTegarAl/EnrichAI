@@ -62,7 +62,7 @@ export function applySuggestions(draft,suggestions,now=new Date().toISOString())
   if(s.value==null|| (field?.policy==='SOURCE_REQUIRED'&&!s.evidence?.trim()))throw new Error('Add source evidence for '+s.label+' before approving.');
   if(s.key==='description')description=s.value;
   else (field.category==='Global'?attributes:categoryAttributes)[s.key]=s.value;
-  provenance[s.key]={policy:field?.policy||'SOURCE_PREFERRED',confidence:s.confidence,evidence:s.evidence||'Mock visual fixture; reviewed by catalog operator',method:s.edited?'human_edited':'human_approved',approved_at:now};
+  provenance[s.key]={policy:field?.policy||'SOURCE_PREFERRED',confidence:s.confidence,evidence:s.evidence||(s.provider==='gemini'?'AI image/title inference; reviewed by catalog operator':'Mock visual fixture; reviewed by catalog operator'),method:s.edited?'human_edited':'human_approved',approved_at:now};
  }
  return {schema_version:'catalog-enrich-v1',sku:draft.sku,title:draft.title,brand:draft.brand,category:draft.category.toLowerCase(),product_type:draft.productType,description,images:[...draft.images],price:{amount:draft.price,currency:'USD'},attributes,[draft.category.toLowerCase()]:categoryAttributes,seo:{meta_title:draft.title,meta_description:description.slice(0,160),slug:draft.title.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')},status:'approved',enrichment:{provider:suggestions.find(s=>s.provider)?.provider||'mock',approved_at:now,provenance},pending_fields:suggestions.filter(s=>!s.selected).map(s=>s.key)};
 }
