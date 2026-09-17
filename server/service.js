@@ -93,6 +93,6 @@ export function createService(env=process.env,fetcher=fetch){
     const rows=parsed.suggestions?.map(r=>({...r,value:r.values??r.value}));return send(200,{suggestions:enforceSourcePolicy(draft,rows),provider:'gemini'});
    }
    fail(404,'Unknown API action.');
-  }catch(error){send(error.status||500,{error:error.status?error.message:'Request failed. Your local work is preserved; please retry.'});}
+  }catch(error){if(!error.status)console.error('Catalog API failure',{name:error.name,message:error.message});send(error.status||500,{error:error.status?error.message:'Request failed. Your local work is preserved; please retry.'});}
  };
 }
