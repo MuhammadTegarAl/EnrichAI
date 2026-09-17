@@ -25,3 +25,8 @@ test('JSONB key reordering preserves valid seed and human approvals',async()=>{
  const stored=reorder(s);assert.doesNotThrow(()=>validateState(stored));
  const record=Object.values(stored.records).find(r=>r.approved?.seed);record.approved.title='Tampered seed';assert.throws(()=>validateState(stored),/Invalid seed/);
 });
+
+test('AI schema deviations become pending review without losing valid suggestions',()=>{
+ const rows=enforceSourcePolicy(initialDraft(),[{key:'primary_color',value:'Black',confidence:.9},{key:'primary_material',value:'Unrecognized fabric',confidence:.9},{key:'target_gender',value:'Male',confidence:97},{key:'unknown',value:'x',confidence:.8},{key:'primary_color',value:'Red',confidence:.8},{key:'description',value:null,confidence:0}]);
+ assert.equal(rows.length,3);assert.equal(rows[0].value,'Black');assert.equal(rows[1].value,null);assert.equal(rows[2].confidence,0);assert.ok(rows.every(r=>!r.selected));
+});
