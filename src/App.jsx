@@ -45,7 +45,7 @@ export function App(){
  const count=suggestions.filter(s=>s.selected).length;
  const summary={total:suggestions.filter(s=>s.value!=null).length,high:high.length,review:suggestions.filter(s=>s.value!=null&&s.confidence<.9).length};
  return <><div className={page==='store'?'':'admin'}>
- {page!=='store'&&<><aside className={'sidebar '+(mobile?'open':'')}><div><div className="brand"><img src="/assets/asset-0.webp" alt="Catalog Enrich AI"/><div><strong>Catalog Enrich</strong><small>Executive prototype</small></div></div><nav>
+ {page!=='store'&&<><aside className={'sidebar '+(mobile?'open':'')}><div><div className="brand"><img src="/brand/catalog-enrich-icon.png" alt="Catalog Enrich AI"/><div><strong>Catalog Enrich</strong><small>Executive prototype</small></div></div><nav>
  <small>CATALOG</small><button onClick={()=>{go('editor');setModal({kind:'products'});}}><I>inventory_2</I>Products <Badge>{catalog.length}</Badge></button><button className={page==='editor'?'active':''} onClick={()=>go('editor')}><I>add_box</I>Product Editor</button>
  <small className="violet">AI ENRICHMENT</small><button className={page==='review'?'active':''} onClick={()=>go('review')}><I>auto_awesome</I>Enrichment Workspace</button><button onClick={()=>openInfo('history')}><I>history_toggle_off</I>Enrichment History</button>
  <small>DATA</small><button className={page==='backend'?'active':''} onClick={()=>go('backend')}><I>data_object</I>Backend Overview</button>
