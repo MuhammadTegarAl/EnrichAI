@@ -1,3 +1,4 @@
+import {COPY_FIELDS,isCopyField,validateCopy} from './content.js';
 import rawTaxonomy from './taxonomy.json' with { type: 'json' };
 export const TYPES=Object.fromEntries([['Footwear','footwear_type'],['Clothing','clothing_type'],['Accessories','accessory_type']].map(([category,key])=>[category,rawTaxonomy.find(f=>f.key===key).format.split(' | ')]));
 const bagTypes=['Backpack','Tote Bag','Shoulder Bag','Crossbody Bag','Handbag','Bucket Bag','Clutch','Duffel Bag','Gym Bag','Waist Bag','Wallet','Card Holder','Pouch'];
@@ -41,14 +42,15 @@ export function validateSuggestions(draft,rows){
  const fields=fieldsFor(draft.category,draft.productType); const seen=new Set();
  return rows.map(r=>{
   const field=fields.find(f=>f.key===r.key);
-  if(seen.has(r.key)||(!field&&r.key!=='description'))throw new Error('Unexpected or duplicate suggestion: '+r.key);
+  if(seen.has(r.key)||(!field&&!isCopyField(r.key)))throw new Error('Unexpected or duplicate suggestion: '+r.key);
   seen.add(r.key);
   if(!Number.isFinite(r.confidence)||r.confidence<0||r.confidence>1)throw new Error('Invalid confidence.');
   if(r.value!=null&&field&&!validateValue(field,r.value,draft))throw new Error('Invalid value for '+field.label);
-  if(r.key==='description'&&(typeof r.value!=='string'||!r.value.trim()))throw new Error('Invalid description.');
+  if(isCopyField(r.key)&&(typeof r.value!=='string'||!r.value.trim()))throw new Error('Invalid '+COPY_FIELDS[r.key]);
+  if(isCopyField(r.key)&&r.contentVersion===2)validateCopy(r.key,r.value);
   const evidence=r.evidence?.trim()||'';
   const blocked=field?.policy==='SOURCE_REQUIRED'&&!evidence;
-  return {...r,label:field?.label||'Product Description',policy:field?.policy||'SOURCE_PREFERRED',value:blocked?null:r.value,evidence,selected:false,edited:false};
+  return {...r,label:field?.label||COPY_FIELDS[r.key],policy:field?.policy||'SOURCE_PREFERRED',value:blocked?null:r.value,evidence,selected:false,edited:false};
  });
 }
 export function applySuggestions(draft,suggestions,now=new Date().toISOString()){
@@ -56,15 +58,16 @@ export function applySuggestions(draft,suggestions,now=new Date().toISOString())
  if(!checked.length)throw new Error('Select at least one suggestion to approve.');
  validateSuggestions(draft,suggestions);
  const fields=fieldsFor(draft.category,draft.productType);
- const attributes={},categoryAttributes={},provenance={}; let description='';
+ const attributes={},categoryAttributes={},provenance={}; let description='';const seoCopy={};
  for(const s of checked){
   const field=fields.find(f=>f.key===s.key);
   if(s.value==null|| (field?.policy==='SOURCE_REQUIRED'&&!s.evidence?.trim()))throw new Error('Add source evidence for '+s.label+' before approving.');
   if(s.key==='description')description=s.value;
+  else if(isCopyField(s.key))seoCopy[s.key]=s.value;
   else (field.category==='Global'?attributes:categoryAttributes)[s.key]=s.value;
   provenance[s.key]={policy:field?.policy||'SOURCE_PREFERRED',confidence:s.confidence,evidence:s.evidence||(s.provider==='gemini'?'AI image/title inference; reviewed by catalog operator':'Mock visual fixture; reviewed by catalog operator'),method:s.edited?'human_edited':'human_approved',approved_at:now};
  }
- return {schema_version:'catalog-enrich-v1',sku:draft.sku,title:draft.title,brand:draft.brand,category:draft.category.toLowerCase(),product_type:draft.productType,description,images:[...draft.images],price:{amount:draft.price,currency:'USD'},attributes,[draft.category.toLowerCase()]:categoryAttributes,seo:{meta_title:draft.title,meta_description:description.slice(0,160),slug:draft.title.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')},status:'approved',enrichment:{provider:suggestions.find(s=>s.provider)?.provider||'mock',approved_at:now,provenance},pending_fields:suggestions.filter(s=>!s.selected).map(s=>s.key)};
+ return {schema_version:'catalog-enrich-v1',sku:draft.sku,title:draft.title,brand:draft.brand,category:draft.category.toLowerCase(),product_type:draft.productType,description,images:[...draft.images],price:{amount:draft.price,currency:'USD'},attributes,[draft.category.toLowerCase()]:categoryAttributes,seo:{meta_title:suggestions.some(s=>isCopyField(s.key)&&s.key!=='description')?(seoCopy.meta_title||''):draft.title,meta_description:suggestions.some(s=>isCopyField(s.key)&&s.key!=='description')?(seoCopy.meta_description||''):description.slice(0,160),slug:draft.title.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'')},status:'approved',enrichment:{provider:suggestions.find(s=>s.provider)?.provider||'mock',approved_at:now,provenance},pending_fields:suggestions.filter(s=>!s.selected).map(s=>s.key)};
 }
 export function flatAttributes(p){return {...p.attributes,...p[p.category]};}
 const canonical=v=>String(v).toLowerCase().replace(/women['’]?s|female/g,'woman').replace(/men['’]?s|male/g,'man').replace(/\bmen\b/g,'man').replace(/\bwomen\b/g,'woman').replace(/[^a-z0-9]+/g,' ').trim();

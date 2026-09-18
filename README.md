@@ -75,3 +75,6 @@ The GitHub repository is connected to Vercel. `vercel.json` uses `npm ci`, `npm 
 - `reference/stitch`, `STITCH-AUDIT.md`: original source and design audit.
 
 No checkout, payments, product feeds or third-party PIM integrations are enabled. All prices and added product claims are demo fixtures.
+
+### Enriched copy
+New enrichment produces a product description of at least 800 characters (prompt target: 1,000–1,500), a separate SEO meta title (maximum 60 characters), and a separately written SEO meta description (maximum 160 characters). Copy uses supported product attributes; unknown specifications must not become marketing claims. SEO keywords come from product identity and attributes, not search-volume research. All three fields have independent edit/approval controls and save to the approved JSON. Invalid generated copy returns a clear error without automatic AI retries. Existing saved content remains compatible; regenerate to get the new copy fields.
