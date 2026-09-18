@@ -78,3 +78,11 @@ No checkout, payments, product feeds or third-party PIM integrations are enabled
 
 ### Enriched copy
 New enrichment produces a product description of at least 800 characters (prompt target: 1,000–1,500), a separate SEO meta title (maximum 60 characters), and a separately written SEO meta description (maximum 160 characters). Copy uses supported product attributes; unknown specifications must not become marketing claims. SEO keywords come from product identity and attributes, not search-volume research. All three fields have independent edit/approval controls and save to the approved JSON. Invalid generated copy returns a clear error without automatic AI retries. Existing saved content remains compatible; regenerate to get the new copy fields.
+
+### Product image inputs
+
+- **Upload** accepts local JPG, PNG, or WebP files.
+- **Multiple URLs** accepts 1–8 direct image URLs, one per line.
+- **JSON Set URL** accepts one public JSON endpoint, then extracts up to eight URLs from an `items` or `images` array. Each entry can be a URL string or an object with `src`, `url`, or `imageUrl`. HTTP image links in the response are normalized to HTTPS.
+
+The JSON endpoint and image host must allow browser access (CORS). The JD Sports image-set shape `{ "items": [{ "src": "..." }] }` is supported.

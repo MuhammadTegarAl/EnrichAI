@@ -1,4 +1,4 @@
-import {isCopyField,validateGeneratedCopy} from '../src/content.js';
+import {dedupeSuggestionRows,isCopyField,normalizeSuggestionKey,validateGeneratedCopy} from '../src/content.js';
 import {createHmac,timingSafeEqual} from 'node:crypto';
 import {isDeepStrictEqual} from 'node:util';
 import {initialState,fieldsFor,validateSuggestions,validateValue,applySuggestions,TYPES} from '../src/domain.js';
@@ -29,18 +29,20 @@ export function enforceSourcePolicy(draft,rows){
  const seen=new Set();
  const normalized=[];
  for(const row of rows){
-  if(!row||typeof row.key!=='string'||seen.has(row.key))continue;
-  const field=allowed.find(f=>f.key===row.key);
-  if(!field&&!isCopyField(row.key))continue;
-  seen.add(row.key);
-  if(isCopyField(row.key)&&(typeof row.value!=='string'||!row.value.trim()))continue;
+  if(!row||typeof row.key!=='string')continue;
+  const key=normalizeSuggestionKey(row.key);
+  if(seen.has(key))continue;
+  const field=allowed.find(f=>f.key===key);
+  if(!field&&!isCopyField(key))continue;
+  seen.add(key);
+  if(isCopyField(key)&&(typeof row.value!=='string'||!row.value.trim()))continue;
   const quote=typeof row.evidence==='string'?row.evidence.trim():'';
   const supported=quote.length>=4&&source.includes(quote);
   const confidence=Number.isFinite(row.confidence)&&row.confidence>=0&&row.confidence<=1?row.confidence:0;
   let value=row.value,reason=typeof row.reason==='string'?row.reason:'';
   if(field?.policy==='SOURCE_REQUIRED'&&!supported){value=null;reason='A supporting excerpt from the supplied source is required.';}
   else if(field&&value!=null&&!validateValue(field,value,draft)){value=null;reason='The AI value did not match the catalog taxonomy. Review the source and enter a valid value.';}
-  normalized.push({...row,value,confidence:value==null?0:confidence,evidence:supported?quote:'',reason,provider:'gemini'});
+  normalized.push({...row,key,value,confidence:value==null?0:confidence,evidence:supported?quote:'',reason,provider:'gemini'});
  }
  if(!normalized.length)fail(502,'Gemini returned no usable suggestions. Please retry.');
  return validateSuggestions(draft,normalized);
@@ -95,7 +97,7 @@ Then include up to 20 relevant attribute suggestions, prioritizing global fields
     const response=await fetcher(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(config.model)}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':env.GEMINI_API_KEY},body:JSON.stringify({contents:[{parts:[{text:prompt},...body.images.map(image=>{const [,mimeType,data]=image.match(/^data:(image\/\w+);base64,(.+)$/);return {inlineData:{mimeType,data}};})]}],generationConfig:{temperature:0.2,maxOutputTokens:6500,responseMimeType:'application/json',responseSchema:schema}}),signal:AbortSignal.timeout(45000)});
     if(!response.ok)fail(response.status===429?429:502,response.status===429?'Gemini free quota reached. Please retry later.':`Gemini could not complete this request (HTTP ${response.status}). Check the configured key/model.`);
     const data=await response.json();let parsed;try{parsed=JSON.parse(data.candidates?.[0]?.content?.parts?.map(p=>p.text||'').join(''));}catch{fail(502,'Gemini did not return valid structured suggestions.');}
-    const rows=parsed.suggestions?.map(r=>({...r,value:r.values??r.value,contentVersion:undefined}));
+    const rows=dedupeSuggestionRows(parsed.suggestions?.map(r=>({...r,value:r.values??r.value,contentVersion:undefined})));
     const suggestions=enforceSourcePolicy(draft,rows);
     try{validateGeneratedCopy(suggestions);}catch(error){fail(502,'AI copy needs regeneration: '+error.message+' No suggestions were replaced.');}
     return send(200,{suggestions:suggestions.map(r=>isCopyField(r.key)?{...r,contentVersion:2}:r),provider:'gemini'});

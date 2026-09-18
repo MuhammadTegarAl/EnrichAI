@@ -1,4 +1,4 @@
-import {validateGeneratedCopy} from './content.js';
+import {dedupeSuggestionRows,validateGeneratedCopy} from './content.js';
 import {api,imageForAI} from './storage.js';
 import {fieldsFor,validateSuggestions} from './domain.js';
 /** Provider contract: enrich(draft, {signal}) -> validated Suggestion[].
@@ -28,7 +28,7 @@ export const mockProvider={
  }
 };
 export const enrichmentProvider=mockProvider;
-export const liveProvider={id:'gemini',async enrich(draft,{signal}={}){const images=await Promise.all(draft.images.slice(0,4).map(src=>imageForAI(src,signal)));const data=await api('enrich',{method:'POST',body:{product:draft,images},signal});return validateSuggestions(draft,data.suggestions);}};
+export const liveProvider={id:'gemini',async enrich(draft,{signal}={}){const images=await Promise.all(draft.images.slice(0,4).map(src=>imageForAI(src,signal)));const data=await api('enrich',{method:'POST',body:{product:draft,images},signal});return validateSuggestions(draft,dedupeSuggestionRows(data.suggestions));}};
 
 /** Prepared transport for a future same-origin Gemini server. Not active in the demo. */
 export function createHttpProvider(endpoint='/api/enrich'){

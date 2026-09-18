@@ -31,6 +31,21 @@ test('AI schema deviations become pending review without losing valid suggestion
  assert.equal(rows.length,3);assert.equal(rows[0].value,'Black');assert.equal(rows[1].value,null);assert.equal(rows[2].confidence,0);assert.ok(rows.every(r=>!r.selected));
 });
 
+test('duplicate and aliased AI copy keys are normalized before client validation',async()=>{
+ const fixture=await mockProvider.enrich(initialDraft(),{delay:0});
+ const copy=fixture.filter(r=>['description','meta_title','meta_description'].includes(r.key)).map(r=>({...r,values:null}));
+ const duplicate={...copy.find(r=>r.key==='meta_title'),key:'SEO Meta Title',value:'Too long '.repeat(20),values:null,confidence:.99};
+ const h=createService(env,async(url,options)=>{
+  if(url.includes('claim_demo_ai_request'))return Response.json(true);
+  return Response.json({candidates:[{content:{parts:[{text:JSON.stringify({suggestions:[...copy,duplicate]})}]}}]});
+ });
+ const login=await request(h,'login','POST',{password:env.DEMO_ADMIN_PASSWORD});
+ const result=await request(h,'enrich','POST',{product:initialDraft(),images:['data:image/jpeg;base64,AAAA']},login.headers['Set-Cookie'].split(';')[0]);
+ assert.equal(result.statusCode,200);
+ assert.equal(result.data.suggestions.filter(r=>r.key==='meta_title').length,1);
+ assert.ok(result.data.suggestions.find(r=>r.key==='meta_title').value.length<=60);
+});
+
  test('short or missing generated copy fails cleanly without automatic paid retries',async()=>{
  for(const badKey of ['description','meta_title','meta_description']){
   let calls=0;const copy=(await mockProvider.enrich(initialDraft(),{delay:0})).filter(r=>['description','meta_title','meta_description'].includes(r.key)).map(r=>({...r,values:null,value:r.key===badKey?'':r.value}));

@@ -11,3 +11,5 @@ Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts
 Demo infrastructure must use free plans only. Do not enable billing, paid fallbacks, paid models, or paid add-ons. Keep API credentials server-side. All category × age × gender seed combinations must remain covered.
 
 Generated product descriptions must be at least 800 characters, comprehensive and grounded in supported attributes. Generate separate e-commerce SEO meta titles and descriptions; do not reuse a truncated product description. Keep all three copy fields editable and subject to human approval.
+
+Product media supports three distinct inputs: local upload, multiple direct image URLs (one per line), and one JSON Set URL whose response contains multiple image records. JSON Set URLs are endpoint URLs, not pasted JSON arrays.
